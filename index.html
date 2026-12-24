@@ -1,0 +1,2149 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>План обучения гитаре: 3 месяца, 1 час в день</title>
+<meta name="description" content="План обучения гитаре на 3 месяца: 84 урока по часу в день, аккорды, бои, разборы 26 песен и тренажёр игры. Работает в браузере без регистрации.">
+<meta property="og:title" content="План обучения гитаре: 3 месяца, 1 час в день">
+<meta property="og:description" content="84 урока по часу в день, аккорды, бои, разборы 26 песен и прослушивание аккордов прямо в браузере.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#9a4f1a">
+<style>
+:root{
+  --bg:#f5f2ec; --card:#ffffff; --ink:#23201c; --muted:#6c655b;
+  --accent:#9a4f1a; --accent-2:#f4e6d7; --line:#e3ddd2;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.62 "Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif}
+main{max-width:1040px;margin:0 auto;padding:24px 16px 70px}
+.hero{background:linear-gradient(135deg,#2a251f 0%,#4b3a29 100%);color:#fff;border-radius:18px;padding:34px 30px;margin-bottom:20px}
+.hero h1{margin:0 0 10px;font-size:clamp(1.5rem,3.6vw,2.2rem);line-height:1.2}
+.hero p{margin:6px 0 0;color:#e9dfd2}
+.hero .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.chip{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);padding:4px 12px;border-radius:999px;font-size:.9rem}
+.toc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin-bottom:24px}
+.toc h2{font-size:1rem;margin:0 0 8px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.toc ol{margin:0;padding-left:20px;columns:2;column-gap:28px}
+.toc li{margin:3px 0}
+.toc a{color:var(--accent);text-decoration:none}
+.toc a:hover{text-decoration:underline}
+section{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px 26px;margin-bottom:22px}
+h2{margin:0 0 14px;font-size:1.45rem;line-height:1.25;color:#2a241d;scroll-margin-top:70px}
+h3{margin:26px 0 10px;font-size:1.12rem;color:var(--accent);line-height:1.3}
+h4{margin:18px 0 6px;font-size:1rem}
+p{margin:8px 0}
+ul,ol{margin:8px 0;padding-left:22px}
+li{margin:4px 0}
+strong{color:#1c1915}
+.table-wrap{overflow-x:auto;margin:12px 0;-webkit-overflow-scrolling:touch}
+table{width:100%;border-collapse:collapse;font-size:.93rem;min-width:560px}
+th,td{border:1px solid var(--line);padding:7px 9px;text-align:left;vertical-align:top}
+th{background:var(--accent-2);color:#3a2a1c;font-weight:600}
+tbody tr:nth-child(even){background:#faf8f4}
+.note{background:#f8f4ec;border-left:4px solid var(--accent);padding:10px 14px;border-radius:0 10px 10px 0;margin:12px 0}
+.summary{background:#edf4ec;border-left:4px solid #4f7a4a;padding:10px 14px;border-radius:0 10px 10px 0;margin:12px 0}
+.stars{white-space:nowrap;color:#b9791f;letter-spacing:1px}
+.dg-sprite{position:absolute;width:0;height:0;overflow:hidden}
+.diagram{width:120px;height:132px;display:block}
+.dg-cell{text-align:center;vertical-align:middle}
+.dg-cell .diagram{margin:0 auto}
+.chord-table{min-width:760px}
+.chord-head{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.chord-head .diagram,.dg-pair .diagram{width:92px;height:101px}
+.dg-pair{display:inline-flex;gap:10px}
+.dg-line{stroke:#7a7267;stroke-width:1.2;stroke-linecap:round}
+.dg-nut{fill:#2a241d}
+.dg-letter{font-size:9px;font-weight:600;fill:#8a8277;text-anchor:middle;font-family:"Segoe UI",system-ui,Arial,sans-serif}
+.dg-mark{font-size:11px;font-weight:700;fill:#23201c;text-anchor:middle;font-family:"Segoe UI",system-ui,Arial,sans-serif}
+.dg-dot{fill:#2a241d}
+.dg-num{font-size:10px;font-weight:700;fill:#ffffff;text-anchor:middle;font-family:"Segoe UI",system-ui,Arial,sans-serif}
+.dg-fret{font-size:8.5px;font-weight:700;fill:#5f584f;text-anchor:middle;font-family:"Segoe UI",system-ui,Arial,sans-serif}
+.barre-box{border:1px solid var(--line);background:#faf8f4;border-radius:14px;padding:14px 16px 16px;margin:14px 0 16px}
+.barre-box h4{margin:0 0 10px;font-size:1rem;color:#3a2c20}
+.barre-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(128px,1fr));gap:12px}
+.barre-card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 8px 8px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:2px}
+.barre-card .diagram{width:110px;height:121px}
+.barre-name{font-weight:700;font-size:1.05rem;color:var(--ink);line-height:1.2}
+.barre-note{font-size:.8rem;color:var(--muted);line-height:1.3}
+.like-col{width:44px;text-align:center}
+.like-cell{text-align:center;padding:4px 4px}
+.like{background:none;border:1px solid transparent;border-radius:8px;padding:2px 6px;font-size:1.15rem;line-height:1.1;cursor:pointer;color:#b9b2a8}
+.like:hover{background:#fbeaea;color:#d05a5a}
+.like[aria-pressed="true"]{color:#d63c3c}
+.fav-box{border:1px solid #f0c9c9;background:#fff7f7;border-radius:14px;padding:14px 16px;margin:14px 0 22px}
+.fav-box h3{color:#b23b3b;margin:0 0 8px;display:flex;align-items:center;gap:8px}
+.fav-count{font-weight:400;font-size:.95rem;color:#b23b3b}
+.fav-empty{margin:4px 0;color:var(--muted);font-size:.93rem}
+.fav-list{display:grid;gap:8px}
+.fav-item{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 12px;display:grid;grid-template-columns:1fr auto;gap:4px 12px;align-items:start}
+.fav-title{font-weight:600}
+.fav-title a{color:var(--ink);text-decoration:none}
+.fav-title a:hover{color:var(--accent);text-decoration:underline}
+.fav-meta{grid-column:1 / -1;font-size:.9rem;color:var(--muted)}
+.fav-remove{background:#fff;border:1px solid var(--line);border-radius:8px;padding:3px 10px;font:inherit;font-size:.85rem;color:#8a5a5a;cursor:pointer}
+.fav-remove:hover{background:#fbeaea;border-color:#e3b5b5}
+.topbar{position:sticky;top:0;z-index:60;background:rgba(245,242,236,.95);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.topbar-inner{max-width:1040px;margin:0 auto;padding:8px 16px;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.topbar-brand{font-weight:700;color:#3a2c20;font-size:.95rem;white-space:nowrap}
+.tabs{display:flex;gap:8px;flex-wrap:wrap}
+.tab{display:inline-flex;align-items:center;gap:6px;font:inherit;font-size:.93rem;font-weight:600;padding:7px 14px;border-radius:999px;border:1px solid var(--line);background:#fff;color:#4a4038;cursor:pointer;line-height:1.2}
+.tab:hover{border-color:#d6b99b;color:var(--accent)}
+.tab[aria-selected="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+.tab-count{font-weight:500;font-size:.85em;opacity:.75}
+.tab[aria-selected="true"] .tab-count{opacity:.9}
+.top-panels{max-width:1040px;margin:0 auto;padding:0 16px}
+.tab-panel{background:var(--card);border:1px solid var(--line);border-radius:16px;margin:14px 0 0;padding:18px 22px;box-shadow:0 8px 22px rgba(60,40,20,.07)}
+.tab-panel h3{margin:0 0 10px;color:var(--accent);display:flex;align-items:baseline;gap:8px}
+.panel-count{font-weight:400;font-size:.95rem;color:var(--muted)}
+.all-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.all-item{display:grid;grid-template-columns:1fr auto;gap:2px 10px;align-items:start;border:1px solid var(--line);border-radius:10px;padding:8px 10px;background:#fdfcf9}
+.all-title{color:var(--ink);text-decoration:none;font-weight:600;font-size:.95rem}
+.all-title:hover{color:var(--accent);text-decoration:underline}
+.all-meta{grid-column:1 / -1;font-size:.85rem;color:var(--muted)}
+.to-top{position:fixed;right:18px;bottom:18px;z-index:70;width:46px;height:46px;border-radius:50%;border:1px solid #d9c7b2;background:#fff;color:var(--accent);font-size:1.3rem;line-height:1;font-weight:700;cursor:pointer;box-shadow:0 6px 16px rgba(60,40,20,.18);display:flex;align-items:center;justify-content:center;transition:opacity .2s,transform .2s}
+.to-top:hover{background:var(--accent);color:#fff;border-color:var(--accent)}
+.to-top:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.to-top[hidden]{display:none}
+.song-modal{position:fixed;inset:0;z-index:100;display:flex;align-items:center;justify-content:center;padding:18px}
+.song-modal[hidden]{display:none}
+.song-modal-backdrop{position:absolute;inset:0;background:rgba(30,24,18,.55)}
+.song-modal-card{position:relative;background:#fff;border-radius:18px;max-width:720px;width:100%;max-height:88vh;overflow:auto;padding:22px 24px 20px;box-shadow:0 18px 50px rgba(20,12,4,.35)}
+.song-modal-close{position:absolute;top:12px;right:12px;width:34px;height:34px;border-radius:50%;border:1px solid var(--line);background:#fff;font-size:1rem;line-height:1;cursor:pointer;color:#6c655b}
+.song-modal-close:hover{background:#f4efe7;color:#23201c}
+.song-modal-title{margin:0 36px 6px 0;font-size:1.25rem;line-height:1.3;color:var(--ink)}
+.song-modal-meta{margin:0 0 4px;font-size:.9rem;color:var(--muted)}
+.song-meta-stars{color:#b9791f;white-space:nowrap;letter-spacing:1px;margin-right:8px}
+.song-section{margin-top:14px}
+.song-section h4{margin:0 0 6px;font-size:.95rem;color:var(--accent)}
+.song-strum{margin:0;background:#f8f4ec;border-left:4px solid var(--accent);border-radius:0 10px 10px 0;padding:8px 12px;font-weight:600;font-size:1.02rem}
+.song-chords{display:flex;flex-wrap:wrap;gap:10px}
+.song-chord{background:#faf8f4;border:1px solid var(--line);border-radius:12px;padding:8px 6px 6px;display:flex;flex-direction:column;align-items:center;gap:2px;min-width:96px}
+.song-chord .diagram{width:88px;height:97px}
+.song-chord-name{font-weight:700;font-size:.95rem}
+.song-parts{display:grid;gap:8px}
+.song-part{border:1px solid var(--line);border-radius:10px;padding:8px 10px;background:#fdfcf9;cursor:pointer;transition:background-color .15s,border-color .15s,box-shadow .15s}
+.song-part:hover{border-color:#d9c7b2}
+.song-part.active{border-color:var(--accent);background:#fff5e8;box-shadow:inset 4px 0 0 var(--accent)}
+.song-part-name{font-weight:700;font-size:.9rem;color:#3a2c20;margin-bottom:4px}
+.song-prog{display:flex;flex-wrap:wrap;align-items:center;gap:4px 2px;font-size:.92rem}
+.chord-chip{display:inline-block;background:#f4e6d7;color:#5e3414;font-weight:700;border-radius:6px;padding:1px 7px;transition:background-color .1s,color .1s,transform .1s}
+.chord-chip.on{background:var(--accent);color:#fff;transform:scale(1.12)}
+.arrow{color:#9a8f80;margin:0 3px}
+.song-note{margin:10px 0 0;font-size:.9rem;color:var(--muted);background:#f8f4ec;border-radius:10px;padding:8px 12px}
+.song-modal-actions{margin-top:14px;display:flex;flex-wrap:wrap;gap:8px}
+.song-jump{font:inherit;font-size:.9rem;font-weight:600;padding:7px 14px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--accent);cursor:pointer;text-decoration:none;display:inline-block}
+.song-jump:hover{background:var(--accent);border-color:var(--accent);color:#fff}
+.song-legal{margin:12px 0 0;font-size:.86rem;color:var(--muted);border-top:1px solid var(--line);padding-top:10px}
+.song-legal a{color:var(--accent);font-weight:600}
+body.modal-open{overflow:hidden}
+.metro{position:fixed;left:18px;bottom:18px;z-index:110;font-size:.9rem}
+.metro-toggle{font:inherit;font-size:.88rem;font-weight:600;padding:9px 16px;border-radius:999px;border:1px solid #d9c7b2;background:#fff;color:var(--accent);cursor:pointer;box-shadow:0 6px 16px rgba(60,40,20,.18)}
+.metro-toggle:hover{background:var(--accent);color:#fff;border-color:var(--accent)}
+.metro-toggle:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.metro-panel{position:absolute;left:0;bottom:52px;width:296px;max-width:calc(100vw - 36px);background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px;box-shadow:0 12px 32px rgba(60,40,20,.25)}
+.metro-panel[hidden]{display:none}
+.metro-row{display:flex;align-items:center;gap:6px;margin:8px 0}
+.metro-row:first-child{margin-top:0}
+.metro-step{flex:0 0 auto;width:28px;height:28px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--accent);font-size:1.05rem;font-weight:700;line-height:1;cursor:pointer}
+.metro-step:hover{background:var(--accent-2)}
+.metro-row input[type=range]{flex:1 1 auto;min-width:60px;accent-color:var(--accent)}
+.metro-bpm{min-width:30px;text-align:right;font-weight:700;font-size:1rem}
+.metro-unit{font-size:.78rem;color:var(--muted)}
+.metro-field{display:flex;align-items:center;gap:6px;flex:1 1 auto;font-size:.85rem}
+.metro-field select{font:inherit;font-size:.85rem;padding:2px 6px;border-radius:8px;border:1px solid var(--line);background:#fff}
+.metro-check{display:flex;align-items:center;gap:5px;font-size:.82rem;color:var(--muted);cursor:pointer}
+.metro-check input{accent-color:var(--accent)}
+.metro-row-play{margin-bottom:4px}
+.metro-start{font:inherit;font-size:.9rem;font-weight:700;padding:6px 16px;border-radius:999px;border:1px solid var(--accent);background:var(--accent);color:#fff;cursor:pointer}
+.metro-start.on{background:#fff;color:var(--accent)}
+.metro-dots{display:flex;gap:5px;margin-left:auto;align-items:center}
+.metro-dot{width:10px;height:10px;border-radius:50%;background:#e3ddd2;transition:background-color .08s,transform .08s}
+.metro-dot.on{background:var(--accent);transform:scale(1.3)}
+.metro-dot.accent{margin-right:4px}
+.metro-dot.accent.on{background:#b3261e}
+.metro-hint{margin:6px 0 0;font-size:.78rem;color:var(--muted);line-height:1.35}
+.song-play.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+.song-tone{display:inline-flex;align-items:center;gap:6px;font-size:.86rem;color:var(--muted)}
+.song-tone select{font:inherit;font-size:.86rem;font-weight:600;padding:6px 10px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer;max-width:210px}
+.song-check{display:inline-flex;align-items:center;gap:6px;font-size:.86rem;color:var(--muted);cursor:pointer}
+.song-check input{accent-color:var(--accent)}
+.song-tone select:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.song-audio-hint{margin:8px 0 0;font-size:.82rem;color:var(--muted)}
+@media (max-width:560px){
+  .metro{left:10px;bottom:10px}
+  .to-top{right:10px;bottom:10px}
+}
+@media (max-width:560px){
+  .song-modal{padding:10px}
+  .song-modal-card{padding:18px 14px 16px;max-height:92vh}
+  .song-chord{min-width:86px}
+  .song-chord .diagram{width:80px;height:88px}
+}
+#favorites{scroll-margin-top:70px}
+tr[id]{scroll-margin-top:70px}
+tr.flash td{background:#fff1c9;transition:background-color .5s}
+footer{color:var(--muted);text-align:center;font-size:.88rem;padding:10px}
+@media (max-width:640px){
+  .toc ol{columns:1}
+  section{padding:18px 14px}
+  .hero{padding:24px 18px}
+  .all-list{grid-template-columns:1fr}
+  .tab-panel{padding:16px 14px}
+}
+@media (max-width:520px){
+  .topbar-brand{display:none}
+  .topbar-inner{justify-content:center}
+}
+@media print{
+  body{background:#fff}
+  main{max-width:none;padding:0}
+  section{border:none;padding:0;margin:0 0 18px}
+  .toc{display:none}
+  h3{break-after:avoid}
+  .like-col,.like-cell,.fav-remove{display:none}
+  .topbar,.top-panels,.to-top,.metro{display:none}
+  tr{break-inside:avoid}
+  a{color:inherit;text-decoration:none}
+}
+</style>
+</head>
+<body>
+<svg class="dg-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+  <defs>
+    <g id="dg-grid">
+      <text class="dg-letter" x="24" y="10">E</text>
+      <text class="dg-letter" x="40" y="10">A</text>
+      <text class="dg-letter" x="56" y="10">D</text>
+      <text class="dg-letter" x="72" y="10">G</text>
+      <text class="dg-letter" x="88" y="10">B</text>
+      <text class="dg-letter" x="104" y="10">E</text>
+      <rect class="dg-nut" x="21" y="32" width="86" height="4" rx="2"/>
+      <line class="dg-line" x1="24" y1="36" x2="24" y2="124"/>
+      <line class="dg-line" x1="40" y1="36" x2="40" y2="124"/>
+      <line class="dg-line" x1="56" y1="36" x2="56" y2="124"/>
+      <line class="dg-line" x1="72" y1="36" x2="72" y2="124"/>
+      <line class="dg-line" x1="88" y1="36" x2="88" y2="124"/>
+      <line class="dg-line" x1="104" y1="36" x2="104" y2="124"/>
+      <line class="dg-line" x1="24" y1="58" x2="104" y2="58"/>
+      <line class="dg-line" x1="24" y1="80" x2="104" y2="80"/>
+      <line class="dg-line" x1="24" y1="102" x2="104" y2="102"/>
+      <line class="dg-line" x1="24" y1="124" x2="104" y2="124"/>
+    </g>
+    <symbol id="ch-em" viewBox="0 0 120 132">
+      <use href="#dg-grid"/>
+      <text class="dg-mark" x="24" y="27">o</text><text class="dg-mark" x="72" y="27">o</text><text class="dg-mark" x="88" y="27">o</text><text class="dg-mark" x="104" y="27">o</text>
+      <circle class="dg-dot" cx="40" cy="69" r="7.5"/><text class="dg-num" x="40" y="69" dy=".35em">2</text>
+      <circle class="dg-dot" cx="56" cy="69" r="7.5"/><text class="dg-num" x="56" y="69" dy=".35em">3</text>
+    </symbol>
+    <symbol id="ch-am" viewBox="0 0 120 132">
+      <use href="#dg-grid"/>
+      <text class="dg-mark" x="24" y="27">x</text><text class="dg-mark" x="40" y="27">o</text><text class="dg-mark" x="104" y="27">o</text>
+      <circle class="dg-dot" cx="56" cy="69" r="7.5"/><text class="dg-num" x="56" y="69" dy=".35em">2</text>
+      <circle class="dg-dot" cx="72" cy="69" r="7.5"/><text class="dg-num" x="72" y="69" dy=".35em">3</text>
+      <circle class="dg-dot" cx="88" cy="47" r="7.5"/><text class="dg-num" x="88" y="47" dy=".35em">1</text>
+    </symbol>
+    <symbol id="ch-c" viewBox="0 0 120 132">
+      <use href="#dg-grid"/>
+      <text class="dg-mark" x="24" y="27">x</text><text class="dg-mark" x="72" y="27">o</text><text class="dg-mark" x="104" y="27">o</text>
+      <circle class="dg-dot" cx="40" cy="91" r="7.5"/><text class="dg-num" x="40" y="91" dy=".35em">3</text>
+      <circle class="dg-dot" cx="56" cy="69" r="7.5"/><text class="dg-num" x="56" y="69" dy=".35em">2</text>
+      <circle class="dg-dot" cx="88" cy="47" r="7.5"/><text class="dg-num" x="88" y="47" dy=".35em">1</text>
+    </symbol>
+    <symbol id="ch-g" viewBox="0 0 120 132">
+      <use href="#dg-grid"/>
+      <text class="dg-mark" x="56" y="27">o</text><text class="dg-mark" x="72" y="27">o</text><text class="dg-mark" x="88" y="27">o</text>
+      <circle class="dg-dot" cx="24" cy="91" r="7.5"/><text class="dg-num" x="24" y="91" dy=".35em">2</text>
+      <circle class="dg-dot" cx="40" cy="69" r="7.5"/><text class="dg-num" x="40" y="69" dy=".35em">1</text>
+      <circle class="dg-dot" cx="104" cy="91" r="7.5"/><text class="dg-num" x="104" y="91" dy=".35em">3</text>
+    </symbol>
+    <symbol id="ch-d" viewBox="0 0 120 132">
+      <use href="#dg-grid"/>
+      <text class="dg-mark" x="24" y="27">x</text><text class="dg-mark" x="40" y="27">x</text><text class="dg-mark" x="56" y="27">o</text>
+      <circle class="dg-dot" cx="72" cy="69" r="7.5"/><text class="dg-num" x="72" y="69" dy=".35em">1</text>
+      <circle class="dg-dot" cx="88" cy="91" r="7.5"/><text class="dg-num" x="88" y="91" dy=".35em">3</text>
+      <circle class="dg-dot" cx="104" cy="69" r="7.5"/><text class="dg-num" x="104" y="69" dy=".35em">2</text>
+    </symbol>
+    <symbol id="ch-dm" viewBox="0 0 120 132">
+      <use href="#dg-grid"/>
+      <text class="dg-mark" x="24" y="27">x</text><text class="dg-mark" x="40" y="27">x</text><text class="dg-mark" x="56" y="27">o</text>
+      <circle class="dg-dot" cx="72" cy="69" r="7.5"/><text class="dg-num" x="72" y="69" dy=".35em">2</text>
+      <circle class="dg-dot" cx="88" cy="91" r="7.5"/><text class="dg-num" x="88" y="91" dy=".35em">3</text>
+      <circle class="dg-dot" cx="104" cy="47" r="7.5"/><text class="dg-num" x="104" y="47" dy=".35em">1</text>
+    </symbol>
+    <symbol id="ch-a" viewBox="0 0 120 132">
+      <use href="#dg-grid"/>
+      <text class="dg-mark" x="24" y="27">x</text><text class="dg-mark" x="40" y="27">o</text><text class="dg-mark" x="104" y="27">o</text>
+      <circle class="dg-dot" cx="56" cy="69" r="7.5"/><text class="dg-num" x="56" y="69" dy=".35em">1</text>
+      <circle class="dg-dot" cx="72" cy="69" r="7.5"/><text class="dg-num" x="72" y="69" dy=".35em">2</text>
+      <circle class="dg-dot" cx="88" cy="69" r="7.5"/><text class="dg-num" x="88" y="69" dy=".35em">3</text>
+    </symbol>
+    <symbol id="ch-e" viewBox="0 0 120 132">
+      <use href="#dg-grid"/>
+      <text class="dg-mark" x="24" y="27">o</text><text class="dg-mark" x="88" y="27">o</text><text class="dg-mark" x="104" y="27">o</text>
+      <circle class="dg-dot" cx="40" cy="69" r="7.5"/><text class="dg-num" x="40" y="69" dy=".35em">2</text>
+      <circle class="dg-dot" cx="56" cy="69" r="7.5"/><text class="dg-num" x="56" y="69" dy=".35em">3</text>
+      <circle class="dg-dot" cx="72" cy="47" r="7.5"/><text class="dg-num" x="72" y="47" dy=".35em">1</text>
+    </symbol>
+    <symbol id="ch-f" viewBox="0 0 120 132">
+      <use href="#dg-grid"/>
+      <text class="dg-mark" x="24" y="27">x</text><text class="dg-mark" x="40" y="27">x</text>
+      <circle class="dg-dot" cx="56" cy="91" r="7.5"/><text class="dg-num" x="56" y="91" dy=".35em">3</text>
+      <circle class="dg-dot" cx="72" cy="69" r="7.5"/><text class="dg-num" x="72" y="69" dy=".35em">2</text>
+      <rect class="dg-dot" x="80.5" y="39.5" width="31" height="15" rx="7.5"/><text class="dg-num" x="96" y="47" dy=".35em">1</text>
+    </symbol>
+    <symbol id="ch-b7" viewBox="0 0 120 132">
+      <use href="#dg-grid"/>
+      <text class="dg-mark" x="24" y="27">x</text><text class="dg-mark" x="88" y="27">o</text>
+      <circle class="dg-dot" cx="40" cy="69" r="7.5"/><text class="dg-num" x="40" y="69" dy=".35em">2</text>
+      <circle class="dg-dot" cx="56" cy="47" r="7.5"/><text class="dg-num" x="56" y="47" dy=".35em">1</text>
+      <circle class="dg-dot" cx="72" cy="69" r="7.5"/><text class="dg-num" x="72" y="69" dy=".35em">3</text>
+      <circle class="dg-dot" cx="104" cy="69" r="7.5"/><text class="dg-num" x="104" y="69" dy=".35em">4</text>
+    </symbol>
+    <symbol id="ch-a7" viewBox="0 0 120 132">
+      <use href="#dg-grid"/>
+      <text class="dg-mark" x="24" y="27">x</text><text class="dg-mark" x="40" y="27">o</text><text class="dg-mark" x="72" y="27">o</text><text class="dg-mark" x="104" y="27">o</text>
+      <circle class="dg-dot" cx="56" cy="69" r="7.5"/><text class="dg-num" x="56" y="69" dy=".35em">2</text>
+      <circle class="dg-dot" cx="88" cy="69" r="7.5"/><text class="dg-num" x="88" y="69" dy=".35em">3</text>
+    </symbol>
+    <symbol id="ch-e7" viewBox="0 0 120 132">
+      <use href="#dg-grid"/>
+      <text class="dg-mark" x="24" y="27">o</text><text class="dg-mark" x="56" y="27">o</text><text class="dg-mark" x="88" y="27">o</text><text class="dg-mark" x="104" y="27">o</text>
+      <circle class="dg-dot" cx="40" cy="69" r="7.5"/><text class="dg-num" x="40" y="69" dy=".35em">2</text>
+      <circle class="dg-dot" cx="72" cy="47" r="7.5"/><text class="dg-num" x="72" y="47" dy=".35em">1</text>
+    </symbol>
+    <g id="dg-grid-barre">
+      <text class="dg-letter" x="24" y="10">E</text>
+      <text class="dg-letter" x="40" y="10">A</text>
+      <text class="dg-letter" x="56" y="10">D</text>
+      <text class="dg-letter" x="72" y="10">G</text>
+      <text class="dg-letter" x="88" y="10">B</text>
+      <text class="dg-letter" x="104" y="10">E</text>
+      <line class="dg-line" x1="24" y1="36" x2="24" y2="124"/>
+      <line class="dg-line" x1="40" y1="36" x2="40" y2="124"/>
+      <line class="dg-line" x1="56" y1="36" x2="56" y2="124"/>
+      <line class="dg-line" x1="72" y1="36" x2="72" y2="124"/>
+      <line class="dg-line" x1="88" y1="36" x2="88" y2="124"/>
+      <line class="dg-line" x1="104" y1="36" x2="104" y2="124"/>
+      <line class="dg-line" x1="24" y1="36" x2="104" y2="36"/>
+      <line class="dg-line" x1="24" y1="58" x2="104" y2="58"/>
+      <line class="dg-line" x1="24" y1="80" x2="104" y2="80"/>
+      <line class="dg-line" x1="24" y1="102" x2="104" y2="102"/>
+      <line class="dg-line" x1="24" y1="124" x2="104" y2="124"/>
+    </g>
+    <symbol id="ch-f-big" viewBox="0 0 120 132">
+      <use href="#dg-grid-barre"/>
+      <text class="dg-fret" x="11" y="47" dy=".35em">1fr</text>
+      <rect class="dg-dot" x="16.5" y="39.5" width="95" height="15" rx="7.5"/><text class="dg-num" x="64" y="47" dy=".35em">1</text>
+      <circle class="dg-dot" cx="40" cy="91" r="7.5"/><text class="dg-num" x="40" y="91" dy=".35em">3</text>
+      <circle class="dg-dot" cx="56" cy="91" r="7.5"/><text class="dg-num" x="56" y="91" dy=".35em">4</text>
+      <circle class="dg-dot" cx="72" cy="69" r="7.5"/><text class="dg-num" x="72" y="69" dy=".35em">2</text>
+    </symbol>
+    <symbol id="ch-bm" viewBox="0 0 120 132">
+      <use href="#dg-grid-barre"/>
+      <text class="dg-fret" x="11" y="47" dy=".35em">2fr</text>
+      <text class="dg-mark" x="24" y="27">x</text>
+      <rect class="dg-dot" x="32.5" y="39.5" width="79" height="15" rx="7.5"/><text class="dg-num" x="72" y="47" dy=".35em">1</text>
+      <circle class="dg-dot" cx="56" cy="91" r="7.5"/><text class="dg-num" x="56" y="91" dy=".35em">3</text>
+      <circle class="dg-dot" cx="72" cy="91" r="7.5"/><text class="dg-num" x="72" y="91" dy=".35em">4</text>
+      <circle class="dg-dot" cx="88" cy="69" r="7.5"/><text class="dg-num" x="88" y="69" dy=".35em">2</text>
+    </symbol>
+    <symbol id="ch-fsharp-m" viewBox="0 0 120 132">
+      <use href="#dg-grid-barre"/>
+      <text class="dg-fret" x="11" y="47" dy=".35em">2fr</text>
+      <rect class="dg-dot" x="16.5" y="39.5" width="95" height="15" rx="7.5"/><text class="dg-num" x="64" y="47" dy=".35em">1</text>
+      <circle class="dg-dot" cx="40" cy="91" r="7.5"/><text class="dg-num" x="40" y="91" dy=".35em">3</text>
+      <circle class="dg-dot" cx="56" cy="91" r="7.5"/><text class="dg-num" x="56" y="91" dy=".35em">4</text>
+    </symbol>
+    <symbol id="ch-csharp-m" viewBox="0 0 120 132">
+      <use href="#dg-grid-barre"/>
+      <text class="dg-fret" x="11" y="47" dy=".35em">4fr</text>
+      <text class="dg-mark" x="24" y="27">x</text>
+      <rect class="dg-dot" x="32.5" y="39.5" width="79" height="15" rx="7.5"/><text class="dg-num" x="72" y="47" dy=".35em">1</text>
+      <circle class="dg-dot" cx="56" cy="91" r="7.5"/><text class="dg-num" x="56" y="91" dy=".35em">3</text>
+      <circle class="dg-dot" cx="72" cy="91" r="7.5"/><text class="dg-num" x="72" y="91" dy=".35em">4</text>
+      <circle class="dg-dot" cx="88" cy="69" r="7.5"/><text class="dg-num" x="88" y="69" dy=".35em">2</text>
+    </symbol>
+    <symbol id="ch-gm" viewBox="0 0 120 132">
+      <use href="#dg-grid-barre"/>
+      <text class="dg-fret" x="11" y="47" dy=".35em">3fr</text>
+      <rect class="dg-dot" x="16.5" y="39.5" width="95" height="15" rx="7.5"/><text class="dg-num" x="64" y="47" dy=".35em">1</text>
+      <circle class="dg-dot" cx="40" cy="91" r="7.5"/><text class="dg-num" x="40" y="91" dy=".35em">3</text>
+      <circle class="dg-dot" cx="56" cy="91" r="7.5"/><text class="dg-num" x="56" y="91" dy=".35em">4</text>
+    </symbol>
+    <symbol id="ch-bb" viewBox="0 0 120 132">
+      <use href="#dg-grid-barre"/>
+      <text class="dg-fret" x="11" y="47" dy=".35em">1fr</text>
+      <text class="dg-mark" x="24" y="27">x</text>
+      <rect class="dg-dot" x="32.5" y="39.5" width="79" height="15" rx="7.5"/><text class="dg-num" x="72" y="47" dy=".35em">1</text>
+      <circle class="dg-dot" cx="56" cy="91" r="7.5"/><text class="dg-num" x="56" y="91" dy=".35em">3</text>
+      <circle class="dg-dot" cx="72" cy="91" r="7.5"/><text class="dg-num" x="72" y="91" dy=".35em">4</text>
+      <circle class="dg-dot" cx="88" cy="91" r="7.5"/><text class="dg-num" x="88" y="91" dy=".35em">2</text>
+    </symbol>
+    <symbol id="ch-dsharp" viewBox="0 0 120 132">
+      <use href="#dg-grid-barre"/>
+      <text class="dg-fret" x="11" y="47" dy=".35em">6fr</text>
+      <text class="dg-mark" x="24" y="27">x</text>
+      <rect class="dg-dot" x="32.5" y="39.5" width="79" height="15" rx="7.5"/><text class="dg-num" x="72" y="47" dy=".35em">1</text>
+      <circle class="dg-dot" cx="56" cy="91" r="7.5"/><text class="dg-num" x="56" y="91" dy=".35em">3</text>
+      <circle class="dg-dot" cx="72" cy="91" r="7.5"/><text class="dg-num" x="72" y="91" dy=".35em">4</text>
+      <circle class="dg-dot" cx="88" cy="91" r="7.5"/><text class="dg-num" x="88" y="91" dy=".35em">2</text>
+    </symbol>
+    <symbol id="ch-cm" viewBox="0 0 120 132">
+      <use href="#dg-grid-barre"/>
+      <text class="dg-fret" x="11" y="47" dy=".35em">3fr</text>
+      <text class="dg-mark" x="24" y="27">x</text>
+      <rect class="dg-dot" x="32.5" y="39.5" width="79" height="15" rx="7.5"/><text class="dg-num" x="72" y="47" dy=".35em">1</text>
+      <circle class="dg-dot" cx="56" cy="91" r="7.5"/><text class="dg-num" x="56" y="91" dy=".35em">3</text>
+      <circle class="dg-dot" cx="72" cy="91" r="7.5"/><text class="dg-num" x="72" y="91" dy=".35em">4</text>
+      <circle class="dg-dot" cx="88" cy="69" r="7.5"/><text class="dg-num" x="88" y="69" dy=".35em">2</text>
+    </symbol>
+  </defs>
+</svg>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <span class="topbar-brand">Гитара · план</span>
+    <div class="tabs" role="tablist" aria-label="Песни">
+      <button class="tab" type="button" role="tab" id="tab-likes" data-tab="likes" aria-controls="panel-likes" aria-selected="false">♥ Лайки <span class="tab-count" id="tabLikesCount">4</span></button>
+      <button class="tab" type="button" role="tab" id="tab-all" data-tab="all" aria-controls="panel-all" aria-selected="false">Все песни <span class="tab-count" id="tabAllCount">26</span></button>
+    </div>
+  </div>
+</header>
+<div class="top-panels">
+  <div class="tab-panel" id="panel-likes" role="tabpanel" aria-labelledby="tab-likes" hidden>
+    <h3>♥ Избранное <span class="panel-count" id="topFavCount"></span></h3>
+    <p class="fav-empty" id="topFavEmpty">Пока пусто. Нажми ♥ у любой песни во вкладке «Все песни» или в списке песен ниже.</p>
+    <div class="fav-list" id="topFavList"></div>
+  </div>
+  <div class="tab-panel" id="panel-all" role="tabpanel" aria-labelledby="tab-all" hidden>
+    <h3>Все песни <span class="panel-count" id="topAllCount"></span></h3>
+    <div class="all-list" id="topAllList"></div>
+  </div>
+</div>
+<main>
+
+<header class="hero">
+  <h1>План обучения гитаре: 3 месяца, 1 час в день</h1>
+  <p>Пошаговый план с нуля до уверенного уровня: аккорды, бои, переборы, фингерстайл, перкуссия, песни и расписание на каждый день.</p>
+  <div class="chips">
+    <span class="chip">3 месяца</span>
+    <span class="chip">1 час в день</span>
+    <span class="chip">84 занятия</span>
+    <span class="chip">работает без интернета</span>
+  </div>
+</header>
+
+<nav class="toc" aria-label="Содержание">
+  <h2>Содержание</h2>
+  <ol>
+    <li><a href="#howto">Как читать план</a></li>
+    <li><a href="#chords">Базовые аккорды</a></li>
+    <li><a href="#boi">Бои и ритмические рисунки</a></li>
+    <li><a href="#finger">Фингерстайл</a></li>
+    <li><a href="#perc">Удары по корпусу (перкуссия)</a></li>
+    <li><a href="#songs">Список песен для разучивания</a></li>
+    <li><a href="#plan">Ежедневный план (расписание)</a></li>
+    <li><a href="#tips">Советы и типичные ошибки</a></li>
+    <li><a href="#favorites">♥ Избранное (быстрый доступ к песням)</a></li>
+  </ol>
+</nav>
+
+<!-- ============================ КАК ЧИТАТЬ ============================ -->
+<section id="howto">
+<h2>Как читать план</h2>
+<ul>
+  <li>Струны считаются снизу вверх: <strong>1-я — самая тонкая</strong>, <strong>6-я — самая толстая</strong>.</li>
+  <li>Лады считаются от порожка (верхней планки на грифе): 1-й лад — первый, и т. д.</li>
+  <li>Пальцы левой руки: <strong>1 — указательный, 2 — средний, 3 — безымянный, 4 — мизинец</strong>.</li>
+  <li>Пальцы правой руки: <strong>p — большой, i — указательный, m — средний, a — безымянный</strong>.</li>
+  <li>Стрелки в боях: <strong>↓</strong> — удар вниз (от 6-й струны к 1-й), <strong>↑</strong> — удар вверх (от 1-й к 6-й), <strong>X</strong> — глушение (короткий «чк», струны приглушены ладонью), <strong>—</strong> — рука проходит мимо струн без звука (пауза).</li>
+  <li>Схемы аккордов: струны идут слева направо от 6-й к 1-й (подписи E A D G B E). <strong>o</strong> — струна открытая, <strong>x</strong> — струну не играть, цифра в кружке — номер пальца. Толстая линия сверху — порожек. У баррэ слева стоит номер лада (например, «2fr»), а полоска — палец 1, который прижимает несколько струн.</li>
+  <li>Строй гитары: 6-я — ми (E), 5-я — ля (A), 4-я — ре (D), 3-я — соль (G), 2-я — си (B), 1-я — ми (E). Проверяй тюнером в начале каждого урока.</li>
+  <li>Названия боёв в разных школах немного отличаются. Ориентируйся на схему стрелок и счёт, а не на название.</li>
+</ul>
+
+<h3>Структура каждого занятия (60 минут)</h3>
+<div class="table-wrap">
+<table>
+<thead><tr><th style="width:110px">Время</th><th>Часть</th></tr></thead>
+<tbody>
+<tr><td>5 мин</td><td>Настройка, разминка кистей</td></tr>
+<tr><td>10 мин</td><td>Повторение вчерашнего (игра в медленном темпе)</td></tr>
+<tr><td>15 мин</td><td>Новая тема урока</td></tr>
+<tr><td>20 мин</td><td>Упражнение урока</td></tr>
+<tr><td>10 мин</td><td>Песня дня</td></tr>
+<tr><td>5 мин</td><td>Записать, что не получилось</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<!-- ============================ 1. АККОРДЫ ============================ -->
+<section id="chords">
+<h2>1. Базовые аккорды</h2>
+
+<p><strong>Порядок изучения (от простого к сложному):</strong><br>
+Em → Am → C → G → D → Dm → A → E → F (малое баррэ) → B7 (H7). Дополнительно: A7 и E7.</p>
+
+<p>Буква <strong>m</strong> в названии значит «минор» (грустнее), без неё — «мажор» (веселее). Цифра <strong>7</strong> — «септаккорд» (особый звук, немного «джазовый»).</p>
+
+<h3>1.1. Таблица всех аккордов</h3>
+<div class="table-wrap">
+<table class="chord-table">
+<thead><tr><th style="width:170px">Аккорд</th><th style="width:136px">Схема</th><th>Струна, лад — палец</th><th style="width:170px">С какой струны играть (бас)</th></tr></thead>
+<tbody>
+<tr><td><strong>Em</strong></td><td class="dg-cell"><svg class="diagram" viewBox="0 0 120 132" role="img" aria-label="Схема аккорда Em"><use href="#ch-em"/></svg></td><td>5-я, 2-й лад — палец 2; 4-я, 2-й лад — палец 3</td><td>все 6 струн</td></tr>
+<tr><td><strong>Am</strong></td><td class="dg-cell"><svg class="diagram" viewBox="0 0 120 132" role="img" aria-label="Схема аккорда Am"><use href="#ch-am"/></svg></td><td>2-я, 1-й лад — палец 1; 4-я, 2-й лад — палец 2; 3-я, 2-й лад — палец 3</td><td>с 5-й струны</td></tr>
+<tr><td><strong>C</strong></td><td class="dg-cell"><svg class="diagram" viewBox="0 0 120 132" role="img" aria-label="Схема аккорда C"><use href="#ch-c"/></svg></td><td>2-я, 1-й лад — палец 1; 4-я, 2-й лад — палец 2; 5-я, 3-й лад — палец 3</td><td>с 5-й струны</td></tr>
+<tr><td><strong>G</strong></td><td class="dg-cell"><svg class="diagram" viewBox="0 0 120 132" role="img" aria-label="Схема аккорда G"><use href="#ch-g"/></svg></td><td>6-я, 3-й лад — палец 2; 5-я, 2-й лад — палец 1; 1-я, 3-й лад — палец 3</td><td>все 6 струн</td></tr>
+<tr><td><strong>D</strong></td><td class="dg-cell"><svg class="diagram" viewBox="0 0 120 132" role="img" aria-label="Схема аккорда D"><use href="#ch-d"/></svg></td><td>3-я, 2-й лад — палец 1; 1-я, 2-й лад — палец 2; 2-я, 3-й лад — палец 3</td><td>с 4-й струны</td></tr>
+<tr><td><strong>Dm</strong></td><td class="dg-cell"><svg class="diagram" viewBox="0 0 120 132" role="img" aria-label="Схема аккорда Dm"><use href="#ch-dm"/></svg></td><td>1-я, 1-й лад — палец 1; 3-я, 2-й лад — палец 2; 2-я, 3-й лад — палец 3</td><td>с 4-й струны</td></tr>
+<tr><td><strong>A</strong></td><td class="dg-cell"><svg class="diagram" viewBox="0 0 120 132" role="img" aria-label="Схема аккорда A"><use href="#ch-a"/></svg></td><td>4-я, 2-й лад — палец 1; 3-я, 2-й лад — палец 2; 2-я, 2-й лад — палец 3</td><td>с 5-й струны</td></tr>
+<tr><td><strong>E</strong></td><td class="dg-cell"><svg class="diagram" viewBox="0 0 120 132" role="img" aria-label="Схема аккорда E"><use href="#ch-e"/></svg></td><td>3-я, 1-й лад — палец 1; 5-я, 2-й лад — палец 2; 4-я, 2-й лад — палец 3</td><td>все 6 струн</td></tr>
+<tr><td><strong>F</strong> (малое баррэ)</td><td class="dg-cell"><svg class="diagram" viewBox="0 0 120 132" role="img" aria-label="Схема аккорда F (малое баррэ)"><use href="#ch-f"/></svg></td><td>палец 1 прижимает 1-ю и 2-ю струны на 1-м ладу; 3-я, 2-й лад — палец 2; 4-я, 3-й лад — палец 3</td><td>с 4-й струны</td></tr>
+<tr><td><strong>B7 (H7)</strong></td><td class="dg-cell"><svg class="diagram" viewBox="0 0 120 132" role="img" aria-label="Схема аккорда B7 (H7)"><use href="#ch-b7"/></svg></td><td>4-я, 1-й лад — палец 1; 5-я, 2-й лад — палец 2; 3-я, 2-й лад — палец 3; 1-я, 2-й лад — палец 4</td><td>с 5-й струны</td></tr>
+<tr><td><strong>A7</strong></td><td class="dg-cell"><svg class="diagram" viewBox="0 0 120 132" role="img" aria-label="Схема аккорда A7"><use href="#ch-a7"/></svg></td><td>4-я, 2-й лад — палец 2; 2-я, 2-й лад — палец 3</td><td>с 5-й струны</td></tr>
+<tr><td><strong>E7</strong></td><td class="dg-cell"><svg class="diagram" viewBox="0 0 120 132" role="img" aria-label="Схема аккорда E7"><use href="#ch-e7"/></svg></td><td>5-я, 2-й лад — палец 2; 3-я, 1-й лад — палец 1</td><td>все 6 струн</td></tr>
+</tbody>
+</table>
+</div>
+<p class="note">Остальные струны в этих аккордах открытые (не зажаты) и должны звучать.</p>
+
+<h3>1.2. Как ставить левую руку (общее правило)</h3>
+<ul>
+  <li>Большой палец лежит на тыльной стороне грифа, примерно за 2-м ладом. Он не вылезает сверху.</li>
+  <li>Пальцы скруглены, как будто держишь яблоко. Струну прижимаешь <strong>кончиком</strong> пальца, а не плоской подушечкой.</li>
+  <li>Палец ставишь <strong>близко к ладу</strong>, к его металлической планке. Чем дальше от лада, тем сильнее надо давить.</li>
+  <li>Нажимаешь ровно столько, чтобы струна звенела чисто. Сильнее — не значит лучше.</li>
+  <li>Запястье не согнуто под прямым углом. Движение идёт от локтя и кисти, рука свободна.</li>
+</ul>
+
+<p><strong>Почему болят пальцы.</strong> Подушечки пальцев сначала нежные: струны режут кожу, появляются покраснения. Это нормально. За 2–4 недели кожа грубеет, появляются мозоли, боль уходит. Ещё болят мышцы предплечья — они учатся новому движению. Опасные сигналы: острая боль, жжение, онемение пальцев, боль в запястье. При них остановись, отдохни, проверь посадку.</p>
+
+<h3>1.3. Каждый аккорд подробно</h3>
+
+<h4 class="chord-head"><span>1. Em (ми минор) — самый простой</span><svg class="diagram" viewBox="0 0 120 132" role="img" aria-label="Схема аккорда Em"><use href="#ch-em"/></svg></h4>
+<ul>
+  <li>Как ставить: палец 2 на 5-ю струну, 2-й лад. Палец 3 на 4-ю струну, 2-й лад. Рука в форме «клешни», мизинец расслаблен.</li>
+  <li>Где болит: подушечки пальцев 2 и 3. Первое время они касаются соседних струн, это проходит.</li>
+  <li>Ошибки: палец 3 задевает 3-ю струну (она не звучит); играешь не все 6 струн; ставишь пальцы далеко от лада; подгибаешь мизинец внутрь.</li>
+</ul>
+
+<h4 class="chord-head"><span>2. Am (ля минор)</span><svg class="diagram" viewBox="0 0 120 132" role="img" aria-label="Схема аккорда Am"><use href="#ch-am"/></svg></h4>
+<ul>
+  <li>Как ставить: 2-я струна, 1-й лад — палец 1. 4-я струна, 2-й лад — палец 2. 3-я струна, 2-й лад — палец 3.</li>
+  <li>Где болит: кончик пальца 1 и мышца между большим и указательным пальцем.</li>
+  <li>Ошибки: палец 1 задевает 1-ю струну (она должна звучать открытой); палец 3 ложится плоско и глушит 3-ю струну; удар по 6-й струне (она в Am не играется); палец 2 стоит слишком далеко от лада.</li>
+</ul>
+
+<h4 class="chord-head"><span>3. C (до мажор)</span><svg class="diagram" viewBox="0 0 120 132" role="img" aria-label="Схема аккорда C"><use href="#ch-c"/></svg></h4>
+<ul>
+  <li>Как ставить: 2-я струна, 1-й лад — палец 1. 4-я струна, 2-й лад — палец 2. 5-я струна, 3-й лад — палец 3. Кисть слегка наклонена.</li>
+  <li>Где болит: мизинец не участвует, но тянут связки пальца 3. Болит основание большого пальца.</li>
+  <li>Ошибки: палец 3 задевает 4-ю струну; палец 2 глушит 3-ю струну; играешь 6-ю струну; палец 1 не дожимает 2-ю струну.</li>
+</ul>
+
+<h4 class="chord-head"><span>4. G (соль мажор)</span><svg class="diagram" viewBox="0 0 120 132" role="img" aria-label="Схема аккорда G"><use href="#ch-g"/></svg></h4>
+<ul>
+  <li>Как ставить: 6-я струна, 3-й лад — палец 2. 5-я струна, 2-й лад — палец 1. 1-я струна, 3-й лад — палец 3. Можно ставить на 1-ю струну палец 4 — так удобнее переходить в C и D.</li>
+  <li>Где болит: растяжка между пальцем 3 и остальными; мизинец.</li>
+  <li>Ошибки: 1-я струна не звучит; рука зажата в «кулак»; палец 2 касается 4-й струны; удар только по верхним струнам (должны звенеть все 6).</li>
+</ul>
+
+<h4 class="chord-head"><span>5. D (ре мажор)</span><svg class="diagram" viewBox="0 0 120 132" role="img" aria-label="Схема аккорда D"><use href="#ch-d"/></svg></h4>
+<ul>
+  <li>Как ставить: 3-я струна, 2-й лад — палец 1. 1-я струна, 2-й лад — палец 2. 2-я струна, 3-й лад — палец 3. Кисть сдвинута к верхним струнам.</li>
+  <li>Где болит: пальцы 2 и 3 в тесной позиции; мизинец.</li>
+  <li>Ошибки: удар по 5-й или 6-й струне (в D они не играются); 2-я струна не звучит; палец 1 задевает 2-ю струну; аккорд ставят далеко от лада.</li>
+</ul>
+
+<h4 class="chord-head"><span>6. Dm (ре минор)</span><svg class="diagram" viewBox="0 0 120 132" role="img" aria-label="Схема аккорда Dm"><use href="#ch-dm"/></svg></h4>
+<ul>
+  <li>Как ставить: 1-я струна, 1-й лад — палец 1. 3-я струна, 2-й лад — палец 2. 2-я струна, 3-й лад — палец 3.</li>
+  <li>Где болит: палец 1 и растяжка с пальцем 3.</li>
+  <li>Ошибки: 1-я струна не звучит (палец 1 стоит криво); палец 3 не дожимает 2-ю струну; играют с 5-й или 6-й струны; в Dm случайно ставят аккорд D (перепутали палец 1 и 2).</li>
+</ul>
+
+<h4 class="chord-head"><span>7. A (ля мажор)</span><svg class="diagram" viewBox="0 0 120 132" role="img" aria-label="Схема аккорда A"><use href="#ch-a"/></svg></h4>
+<ul>
+  <li>Как ставить: 4-я, 3-я и 2-я струны на 2-м ладу: пальцы 1, 2, 3. Пальцы ставят наискось, близко к ладу.</li>
+  <li>Где болит: три пальца в одной тесной позиции, болит мизинец от напряжения кисти.</li>
+  <li>Ошибки: палец 1 задевает 1-ю струну (она должна звучать открытой); палец 3 задевает 1-ю струну; играют 6-ю струну; пальцы лежат плоско, а не кончиками.</li>
+</ul>
+
+<h4 class="chord-head"><span>8. E (ми мажор)</span><svg class="diagram" viewBox="0 0 120 132" role="img" aria-label="Схема аккорда E"><use href="#ch-e"/></svg></h4>
+<ul>
+  <li>Как ставить: 3-я струна, 1-й лад — палец 1. 5-я струна, 2-й лад — палец 2. 4-я струна, 2-й лад — палец 3.</li>
+  <li>Где болит: подушечки пальцев; связка между E и Am требует привыкания, потому что меняются все три пальца.</li>
+  <li>Ошибки: палец 1 задевает 2-ю струну; 3-я струна не звучит; играют только 1–3 струны; E путают с Em (лишний палец на 4-й струне).</li>
+</ul>
+
+<h4 class="chord-head"><span>9. F (малое баррэ)</span><svg class="diagram" viewBox="0 0 120 132" role="img" aria-label="Схема аккорда F (малое баррэ)"><use href="#ch-f"/></svg></h4>
+<ul>
+  <li>Как ставить: палец 1 лежит на ребре и прижимает 1-ю и 2-ю струны на 1-м ладу. 3-я струна, 2-й лад — палец 2. 4-я струна, 3-й лад — палец 3. «Баррэ» — это когда один палец прижимает несколько струн.</li>
+  <li>Где болит: палец 1 и мышца кисти; здесь давление больше всего, это самый трудный аккорд первого месяца.</li>
+  <li>Ошибки: палец 1 лежит плоско и глушит 3-ю струну; 1-я или 2-я струна не звучит; рука зажата, большой палец вылез сверху; играют с 5-й или 6-й струны.</li>
+</ul>
+
+<h4 class="chord-head"><span>10. B7 (H7)</span><svg class="diagram" viewBox="0 0 120 132" role="img" aria-label="Схема аккорда B7 (H7)"><use href="#ch-b7"/></svg></h4>
+<ul>
+  <li>Как ставить: 4-я струна, 1-й лад — палец 1. 5-я струна, 2-й лад — палец 2. 3-я струна, 2-й лад — палец 3. 1-я струна, 2-й лад — палец 4.</li>
+  <li>Где болит: мизинец (палец 4) — он самый слабый; растяжка пальцев.</li>
+  <li>Ошибки: палец 4 не дожимает 1-ю струну; 2-я струна глушится (она должна звучать открытой); играют 6-ю струну; мизинец стоит далеко от лада.</li>
+</ul>
+
+<h4 class="chord-head"><span>Бонус: A7 и E7</span><span class="dg-pair"><svg class="diagram" viewBox="0 0 120 132" role="img" aria-label="Схема аккорда A7"><use href="#ch-a7"/></svg><svg class="diagram" viewBox="0 0 120 132" role="img" aria-label="Схема аккорда E7"><use href="#ch-e7"/></svg></span></h4>
+<ul>
+  <li>A7: 4-я, 2-й лад — палец 2; 2-я, 2-й лад — палец 3. Играть с 5-й струны.</li>
+  <li>E7: 5-я, 2-й лад — палец 2; 3-я, 1-й лад — палец 1. Играть все 6 струн. Это E без одного пальца — проще, чем E.</li>
+  <li>Ошибки: в A7 задевают 3-ю струну (она открытая); в E7 не ставят палец 1 и играют E.</li>
+</ul>
+</section>
+
+<!-- ============================ 2. БОИ ============================ -->
+<section id="boi">
+<h2>2. Бои и ритмические рисунки</h2>
+
+<h3>Правила правой руки</h3>
+<ul>
+  <li>Локоть у края корпуса, кисть свободна. Движение идёт от локтя, потом подключается запястье.</li>
+  <li>Удар вниз — ногтями указательного и остальных пальцев (или всеми пальцами). Удар вверх — большим пальцем (подушечкой). Как удобно — так и играй: главное, чтобы звук был ровный.</li>
+  <li>Глушение: ребром ладони или основанием ладони кладёшь руку на струны у порожка, они перестают звенеть. Это короткий «чк».</li>
+  <li>Играй под метроном или считай вслух: «раз-и-два-и».</li>
+</ul>
+
+<div class="table-wrap">
+<table>
+<thead><tr><th style="width:34px">№</th><th>Бой</th><th>Схема</th><th>Счёт</th><th>Где отрабатывать</th><th>Песни</th></tr></thead>
+<tbody>
+<tr><td>1</td><td><strong>Четвёрка</strong></td><td>↓ ↑ ↓ ↑</td><td>раз-и-два-и</td><td>Em, Am, C, G</td><td>«Пачка сигарет», «Кукушка», «Когда твоя девушка больна», «Группа крови» (простая версия)</td></tr>
+<tr><td>2</td><td><strong>Четвёрка с глушением</strong></td><td>↓ ↑ X ↑</td><td>раз-и-два-и</td><td>Am, Em, C</td><td>«Крошка моя» (вступление), «Музыка нас связала» (лёгкий вариант)</td></tr>
+<tr><td>3</td><td><strong>Шестёрка</strong></td><td>↓ — ↓ ↑ — ↑ ↓ ↑ (звучат: ↓ ↓ ↑ ↑ ↓ ↑)</td><td>раз-и-два-и-три-и-четыре-и</td><td>C, G, Dm, Am</td><td>«Что такое осень», «Перемен», «Звезда по имени Солнце» (упрощённо), «Perfect»</td></tr>
+<tr><td>4</td><td><strong>Шестёрка с глушением</strong></td><td>↓ X ↑ ↑ X ↑</td><td>как в шестёрке, глушение на 2-м и 5-м звучании</td><td>Am, Dm, E, Em</td><td>«Демобилизация», «Крошка моя», «Музыка нас связала»</td></tr>
+<tr><td>5</td><td><strong>Восьмёрка</strong></td><td>↓ ↑ ↓ ↑ ↓ ↑ ↓ ↑</td><td>раз-и-два-и-три-и-четыре-и</td><td>быстрые песни, Em, Am</td><td>быстрые версии «Кино», «Музыка нас связала» (диско-вариант)</td></tr>
+<tr><td>6</td><td><strong>Восьмёрка с глушением</strong></td><td>↓ X ↑ ↑ ↓ ↑ X ↑ (глушение на 2-м и 7-м ударе)</td><td>как в восьмёрке</td><td>G, C, Am</td><td>«Агата Кристи», быстрые русские рок-песни</td></tr>
+<tr><td>7</td><td><strong>Бой с басом</strong></td><td>Б ↓ ↑ Б ↑ ↓ ↑</td><td>раз-и-два-и-три-и-четыре-и</td><td>Am, G, Em (бас — своим пальцем по 5-й или 6-й струне)</td><td>«Когда твоя девушка больна» (куплеты), «Пачка сигарет» (куплеты)</td></tr>
+<tr><td>8</td><td><strong>Бой с перебором (смешанный)</strong></td><td>Б — 3 — 2 — 1 — ↓ — ↑</td><td>раз-и-два-и-три-и</td><td>Am, C, Em</td><td>«Кукушка», «Perfect»</td></tr>
+</tbody>
+</table>
+</div>
+
+<h3>Описание каждого боя</h3>
+<p><strong>1. Четвёрка.</strong> Четыре ровных удара: вниз, вверх, вниз, вверх. Рука движется как маятник. Рука не замирает между ударами. Это база, из неё растут остальные бои. Лучше всего тренировать на переходе Em → Am → C → G.</p>
+<p><strong>2. Четвёрка с глушением.</strong> Первые два удара обычные, третий — глушение ребром ладони, четвёртый — вверх. Звучит как барабан: «ту-ту-чк-ту». Хорошо звучит на Am и Em.</p>
+<p><strong>3. Шестёрка.</strong> Восемь движений руки, но звучат только шесть: на «и» после первого удара и на «три» рука проходит мимо струн (холостое движение). Получается «ту-ту-ту-ту-ту-ту» с акцентом на «раз». Главная ошибка — останавливать руку на паузе. Рука двигается всегда, просто не касается струн.</p>
+<p><strong>4. Шестёрка с глушением.</strong> Та же шестёрка, но вместо 2-го и 5-го звучащего удара — глушение. Звук становится собраннее и ритмичнее. Это самый «популярный» бой для русских песен.</p>
+<p><strong>5. Восьмёрка.</strong> Восемь ударов подряд, ровно, без пауз. Сильный акцент на «раз» и «три»: удар чуть громче. Играй медленно с метрономом 60, потом ускоряй.</p>
+<p><strong>6. Восьмёрка с глушением.</strong> Замени 2-й и 7-й удары на глушение. Бой для энергичных песен.</p>
+<p><strong>7. Бой с басом.</strong> На «раз» удар большим пальцем по басовой струне аккорда (Am — 5-я, G — 6-я, D — 4-я). Дальше обычные удары. Бас даёт песне «фундамент», звук становится полнее.</p>
+<p><strong>8. Бой с перебором.</strong> Сначала перебор: бас, 3-я, 2-я, 1-я струны (пальцы p, i, m, a), потом два удара вниз-вверх. Соединяет мягкость перебора и ритм боя. Играй медленно: бас — 3 — 2 — 1 — ↓ — ↑, и снова.</p>
+</section>
+
+<!-- ============================ 3. ФИНГЕРСТАЙЛ ============================ -->
+<section id="finger">
+<h2>3. Фингерстайл (простые вариации)</h2>
+
+<p><strong>«Перебор»</strong> — это когда струны щиплют по очереди пальцами, а не бьют по ним. Звучит мягко, подходит для лирики. Большой палец (p) играет бас: для Am и C — 5-я струна, для Em и G — 6-я, для D и Dm — 4-я.</p>
+
+<div class="table-wrap">
+<table>
+<thead><tr><th style="width:34px">№</th><th>Перебор</th><th>Струны и пальцы</th><th>Как считать</th></tr></thead>
+<tbody>
+<tr><td>1</td><td><strong>Бас-3-2-1</strong></td><td>p — бас; i — 3-я; m — 2-я; a — 1-я</td><td>раз-два-три-четыре</td></tr>
+<tr><td>2</td><td><strong>Бас-3-2-3-1-3</strong></td><td>p — бас; i — 3-я; m — 2-я; i — 3-я; a — 1-я; i — 3-я</td><td>6 ровных нот</td></tr>
+<tr><td>3</td><td><strong>Бас-3-2-1-2-3</strong></td><td>p — бас; i — 3-я; m — 2-я; a — 1-я; m — 2-я; i — 3-я</td><td>6 ровных нот</td></tr>
+<tr><td>4</td><td><strong>Бас-3-2-3-1-3-2-3</strong></td><td>p — бас; i — 3-я; m — 2-я; i — 3-я; a — 1-я; i — 3-я; m — 2-я; i — 3-я</td><td>8 ровных нот (удобно на 4/4)</td></tr>
+<tr><td>5</td><td><strong>Бас + два звука</strong></td><td>p — бас вместе с a — 1-я (одновременно); потом m — 2-я; i — 3-я</td><td>«щипок» на «раз»</td></tr>
+</tbody>
+</table>
+</div>
+
+<h3>Как совмещать бас и мелодию</h3>
+<ul>
+  <li>Сначала выучи только бас: большой палец ровно стучит на «раз» (и на «три» в более сложных вариантах).</li>
+  <li>Потом выучи только верх: пальцы i, m, a идут по 3-й, 2-й и 1-й струнам.</li>
+  <li>Потом соедини медленно: бас — верх — бас — верх. Если сбиваешься, замедли.</li>
+  <li>Мелодию снимают с аккорда: ты держишь Am, а на 1-й и 2-й струнах звучат ноты аккорда. Если нужно изменить мелодию, переставляешь палец на нужный лад.</li>
+  <li>Бас — это «ноги» музыки, мелодия — «голос». Бас должен звучать ровно и не громче мелодии.</li>
+</ul>
+
+<h3>Простые фингерстайл-паттерны на базовых аккордах</h3>
+<div class="table-wrap">
+<table>
+<thead><tr><th>Паттерн</th><th>Схема</th><th>Аккорды</th></tr></thead>
+<tbody>
+<tr><td><strong>A. «Качели»</strong></td><td>p(бас) — m(2-я) — a(1-я) — m(2-я) — i(3-я) — m(2-я)</td><td>Am, Em, C, G</td></tr>
+<tr><td><strong>B. «Волна»</strong></td><td>p(бас) — 3 — 2 — 1 — 2 — 3 (p-i-m-a-m-i)</td><td>Am, C, Dm</td></tr>
+<tr><td><strong>C. «Перезвон»</strong></td><td>p(бас) + a(1-я) вместе, затем m(2-я), i(3-я), m(2-я)</td><td>C, G, Am</td></tr>
+<tr><td><strong>D. «Бас-бой»</strong></td><td>p(бас) — 3 — 2 — 1 — ↓ — ↑</td><td>Em, Am</td></tr>
+</tbody>
+</table>
+</div>
+
+<p class="note">Задача на 3-й месяц: сыграть одну песню целиком перебором и одну — боем, а в «Кукушке» или «Perfect» совместить: куплет перебором, припев боем.</p>
+</section>
+
+<!-- ============================ 4. ПЕРКУССИЯ ============================ -->
+<section id="perc">
+<h2>4. Удары по корпусу (перкуссия)</h2>
+
+<p>Перкуссия — это ритмичные удары по корпусу и струнам. Гитара становится «барабанами». Не нужно бить сильно: звук даёт корпус, а не сила.</p>
+
+<div class="table-wrap">
+<table>
+<thead><tr><th style="width:170px">Приём</th><th>Как делать</th><th style="width:160px">Звук</th></tr></thead>
+<tbody>
+<tr><td><strong>Бочка</strong></td><td>Основание ладони или ладонь бьёт по верхней деке у розетки (или у нижнего края корпуса)</td><td>Глухой «бум»</td></tr>
+<tr><td><strong>Щелчок</strong></td><td>Ребро ладони глушит струны и коротко бьёт по ним; или хлопок по приглушённым струнам</td><td>Короткое «чк»</td></tr>
+<tr><td><strong>Слэп</strong></td><td>Большой палец шлёпает по струнам у розетки</td><td>Звонкий «шлёп»</td></tr>
+<tr><td><strong>Хлопок по корпусу</strong></td><td>Ладонь бьёт по боку или по деке</td><td>«Хлоп»</td></tr>
+</tbody>
+</table>
+</div>
+
+<h3>Простые перкуссионные паттерны</h3>
+<p>Счёт «раз-и-два-и».</p>
+<div class="table-wrap">
+<table>
+<thead><tr><th style="width:34px">№</th><th>Схема</th><th>Описание</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>↓ — X(щелчок) — ↑ — Б(бочка)</td><td>Удар вниз, глушение-щелчок, удар вверх, бочка ладонью по деке</td></tr>
+<tr><td>2</td><td>↓ X ↑ Б ↓ X ↑ Б</td><td>То же на такт 4/4: два раза подряд</td></tr>
+<tr><td>3</td><td>↓ ↑ X ↑ + бочка на «раз»</td><td>Четвёрка с глушением, а на «раз» вместо удара по струнам — бочка по деке</td></tr>
+<tr><td>4</td><td>Б ↓ X ↑ Б ↓ X ↑</td><td>Бочка и щелчок чередуются с ударами по струнам</td></tr>
+</tbody>
+</table>
+</div>
+
+<h3>Как совмещать с боем</h3>
+<ul>
+  <li>Сначала отдельно тренируй бочку и щелчок без аккордов.</li>
+  <li>Потом играй один аккорд (Em) и добавляй бочку на «раз», а щелчок — на «два».</li>
+  <li>Только потом добавляй смену аккордов и песню.</li>
+  <li>Начинай с медленного темпа (60 ударов в минуту) и метронома.</li>
+</ul>
+
+<p class="note"><strong>Песни для перкуссии:</strong> «Перемен» (версия в Em), «Звезда по имени Солнце», «Демобилизация», «Полковнику никто не пишет» (там уместны ровные удары вниз с акцентами).</p>
+</section>
+
+<!-- ============================ 5. ПЕСНИ ============================ -->
+<section id="songs">
+<h2>5. Список песен для разучивания</h2>
+
+<p>Аккорды даны в распространённых версиях. У разных разборов бывают варианты. Сложность: <span class="stars">★☆☆☆☆</span> — очень просто, <span class="stars">★★★★★</span> — сложно.</p>
+
+<p>Нажми <strong>♥</strong> у песни — она попадёт в группу «Избранное» в начале этого раздела. Нажми на название песни (в списке, в избранном или во вкладке «Все песни») — откроется карточка песни: бой, схемы всех аккордов и порядок аккордов по частям. Лайки сохраняются в браузере.</p>
+
+<div class="fav-box" id="favorites">
+  <h3>♥ Избранное <span class="fav-count" id="favCount"></span></h3>
+  <p class="fav-empty" id="favEmpty">Пока пусто. Нажми ♥ у любой песни в списке ниже — она появится здесь.</p>
+  <div class="fav-list" id="favList"></div>
+</div>
+
+<h3>Простые (для новичка)</h3>
+<div class="table-wrap">
+<table>
+<thead><tr><th class="like-col" scope="col" title="Лайк">♥</th><th style="width:34px">№</th><th>Песня</th><th>Аккорды</th><th>Бой / перебор</th><th>Сложность</th><th>Что тренирует</th></tr></thead>
+<tbody>
+<tr id="song-pachka"><td class="like-cell"><button class="like" type="button" data-song="pachka" aria-pressed="true" aria-label="В избранное: Кино (Виктор Цой) — «Пачка сигарет»">♥</button></td><td>1</td><td><strong>Кино (Виктор Цой) — «Пачка сигарет»</strong></td><td>Вступление и припев: Am → C → D → Em. Куплет: Em → Am → C → D → Em</td><td>Четвёрка ↓↑↓↑</td><td><span class="stars">★★☆☆☆</span></td><td>Смена 4 аккордов, ровный бой</td></tr>
+<tr id="song-devushka"><td class="like-cell"><button class="like" type="button" data-song="devushka" aria-pressed="false" aria-label="В избранное: Кино — «Когда твоя девушка больна»">♥</button></td><td>2</td><td><strong>Кино — «Когда твоя девушка больна»</strong></td><td>Куплет: G → Em → C → D. Припев: C → D → G → Em</td><td>Четвёрка (в куплете — бой с басом)</td><td><span class="stars">★★☆☆☆</span></td><td>Переходы G–Em и C–D, бас в бою</td></tr>
+<tr id="song-kukushka"><td class="like-cell"><button class="like" type="button" data-song="kukushka" aria-pressed="false" aria-label="В избранное: Кино — «Кукушка»">♥</button></td><td>3</td><td><strong>Кино — «Кукушка»</strong></td><td>Вступление: Am → C → G. Куплет: Am → G → Dm → Am. Припев: G → F → Am</td><td>Четвёрка</td><td><span class="stars">★★☆☆☆</span></td><td>Первое малое баррэ F, смена аккордов</td></tr>
+<tr id="song-gruppa-prost"><td class="like-cell"><button class="like" type="button" data-song="gruppa-prost" aria-pressed="false" aria-label="В избранное: Кино — «Группа крови» (простая версия)">♥</button></td><td>4</td><td><strong>Кино — «Группа крови»</strong> (простая версия, без баррэ)</td><td>Куплет: Am → Em → Am → G. Припев: Am → Em → Dm → G</td><td>Четвёрка</td><td><span class="stars">★★☆☆☆</span></td><td>Am–Em, Dm–G</td></tr>
+<tr id="song-knockin"><td class="like-cell"><button class="like" type="button" data-song="knockin" aria-pressed="false" aria-label="В избранное: Bob Dylan — «Knockin' on Heaven's Door»">♥</button></td><td>5</td><td><strong>Bob Dylan — «Knockin' on Heaven's Door»</strong></td><td>G → D → Am; G → D → C</td><td>Четвёрка или шестёрка</td><td><span class="stars">★☆☆☆☆</span></td><td>Первая песня целиком, три аккорда</td></tr>
+<tr id="song-perfect"><td class="like-cell"><button class="like" type="button" data-song="perfect" aria-pressed="false" aria-label="В избранное: Ed Sheeran — «Perfect»">♥</button></td><td>6</td><td><strong>Ed Sheeran — «Perfect»</strong> (каподастр на 1-м ладу)</td><td>G → Em → C → D (весь куплет и припев)</td><td>Три удара вниз на аккорд (↓↓↓) или перебор</td><td><span class="stars">★★☆☆☆</span></td><td>Ровный темп, один круг аккордов на всю песню</td></tr>
+<tr id="song-kroshka"><td class="like-cell"><button class="like" type="button" data-song="kroshka" aria-pressed="false" aria-label="В избранное: Руки Вверх — «Крошка моя»">♥</button></td><td>7</td><td><strong>Руки Вверх — «Крошка моя»</strong> (упрощённо в Am; оригинал в Bm с баррэ)</td><td>Am → Dm → F</td><td>Шестёрка с глушением ↓X↑↑X↑</td><td><span class="stars">★★☆☆☆</span></td><td>Бой с глушением, три аккорда</td></tr>
+<tr id="song-zombie"><td class="like-cell"><button class="like" type="button" data-song="zombie" aria-pressed="false" aria-label="В избранное: The Cranberries — «Zombie»">♥</button></td><td>8</td><td><strong>The Cranberries — «Zombie»</strong></td><td>Em → C → G → D (куплет и припев)</td><td>Четвёрка или шестёрка</td><td><span class="stars">★★☆☆☆</span></td><td>Сильные доли, один круг аккордов</td></tr>
+<tr id="song-kota"><td class="like-cell"><button class="like" type="button" data-song="kota" aria-pressed="true" aria-label="В избранное: ZHANULKA — «Ты похож на кота»">♥</button></td><td>9</td><td><strong>ZHANULKA — «Ты похож на кота»</strong> (каподастр на 4-м ладу)</td><td>Куплет и припев: C → Am → Em → G (с каподастром на 4-м ладу). Оригинал без капо: E → C#m → G#m → B (с баррэ)</td><td>Шестёрка; в припеве — восьмёрка</td><td><span class="stars">★★☆☆☆</span></td><td>Каподастр, смена C–Am–Em–G, шестёрка</td></tr>
+<tr id="song-el-problemo"><td class="like-cell"><button class="like" type="button" data-song="el-problemo" aria-pressed="true" aria-label="В избранное: Моргенштерн — «El Problemo»">♥</button></td><td>10</td><td><strong>Моргенштерн (feat. Тимати) — «El Problemo»</strong></td><td>Куплет и припев: Am → Dm (весь трек на двух аккордах)</td><td>Четвёрка ↓↑↓↑ или бой с басом (под речитатив)</td><td><span class="stars">★★☆☆☆</span></td><td>Два аккорда, быстрая смена Am–Dm</td></tr>
+</tbody>
+</table>
+</div>
+
+<h3>Средние</h3>
+<div class="table-wrap">
+<table>
+<thead><tr><th class="like-col" scope="col" title="Лайк">♥</th><th style="width:34px">№</th><th>Песня</th><th>Аккорды</th><th>Бой / перебор</th><th>Сложность</th><th>Что тренирует</th></tr></thead>
+<tbody>
+<tr id="song-vosmiklassnitsa"><td class="like-cell"><button class="like" type="button" data-song="vosmiklassnitsa" aria-pressed="false" aria-label="В избранное: Кино — «Восьмиклассница»">♥</button></td><td>11</td><td><strong>Кино — «Восьмиклассница»</strong></td><td>Куплет: Am → Em → C → G → F → G → C → Am. Припев: F → G → C → Am</td><td>Четвёрка (можно с глушением ↓↑X↑)</td><td><span class="stars">★★★☆☆</span></td><td>Малый F в быстрой смене, много аккордов</td></tr>
+<tr id="song-zvezda"><td class="like-cell"><button class="like" type="button" data-song="zvezda" aria-pressed="false" aria-label="В избранное: Кино — «Звезда по имени Солнце»">♥</button></td><td>12</td><td><strong>Кино — «Звезда по имени Солнце»</strong></td><td>Куплет: Am → C → Dm → G → Dm → Am</td><td>Шестёрка (упрощённо); оригинальный бой сложнее</td><td><span class="stars">★★★☆☆</span></td><td>Dm после G, длинные строки без остановки</td></tr>
+<tr id="song-peremen"><td class="like-cell"><button class="like" type="button" data-song="peremen" aria-pressed="false" aria-label="В избранное: Кино — «Перемен» (версия в Em)">♥</button></td><td>13</td><td><strong>Кино — «Перемен»</strong> (версия в Em)</td><td>Куплет: Em → G → D → Em. Припев: Am → G → D → Em</td><td>Шестёрка ↓↓↑↑↓↑</td><td><span class="stars">★★★☆☆</span></td><td>Шестёрка, переход G→D</td></tr>
+<tr id="song-osen"><td class="like-cell"><button class="like" type="button" data-song="osen" aria-pressed="false" aria-label="В избранное: ДДТ — «Что такое осень»">♥</button></td><td>14</td><td><strong>ДДТ — «Что такое осень»</strong></td><td>Куплет: Am → E → Am → A7 → Dm → E → Am → F → Dm → E → Am. Припев: Am → F → Dm → E</td><td>Шестёрка</td><td><span class="stars">★★★☆☆</span></td><td>A7, E и F в одной песне</td></tr>
+<tr id="song-demobilizatsiya"><td class="like-cell"><button class="like" type="button" data-song="demobilizatsiya" aria-pressed="false" aria-label="В избранное: Сектор Газа — «Демобилизация»">♥</button></td><td>15</td><td><strong>Сектор Газа — «Демобилизация»</strong></td><td>Куплет: Am → A7 → Dm → Am → E → Am</td><td>Шестёрка с глушением ↓X↑↑X↑</td><td><span class="stars">★★★☆☆</span></td><td>Глушение, Am–A7–Dm</td></tr>
+<tr id="song-muzyka"><td class="like-cell"><button class="like" type="button" data-song="muzyka" aria-pressed="false" aria-label="В избранное: Мираж — «Музыка нас связала»">♥</button></td><td>16</td><td><strong>Мираж — «Музыка нас связала»</strong></td><td>Вступление: Em → Am → B7 → Em. Куплет: Em → C → B7 → Em → C → D → Am → D → G → B7 → Em → C → B7. Припев: Em → Am → B7 → Em → Am → B7 → C → G → Am → B7 → Em</td><td>Четвёрка или шестёрка с глушением</td><td><span class="stars">★★★☆☆</span></td><td>B7, длинные цепочки аккордов</td></tr>
+<tr id="song-ryumka"><td class="like-cell"><button class="like" type="button" data-song="ryumka" aria-pressed="false" aria-label="В избранное: Григорий Лепс — «Рюмка водки на столе»">♥</button></td><td>17</td><td><strong>Григорий Лепс — «Рюмка водки на столе»</strong></td><td>Вступление: Am → F → C → E7. Куплет: C → G → Am → C → Em → Dm → G → C. Припев: Am → C → E7 → Am</td><td>Шестёрка</td><td><span class="stars">★★★☆☆</span></td><td>E7, смена темпа, широкий круг аккордов</td></tr>
+<tr id="song-rising-sun"><td class="like-cell"><button class="like" type="button" data-song="rising-sun" aria-pressed="false" aria-label="В избранное: The Animals — «House of the Rising Sun»">♥</button></td><td>18</td><td><strong>The Animals — «House of the Rising Sun»</strong></td><td>Am → C → D → F → Am → C → E7</td><td>Перебор «бас-3-2-1-2-3» (6/8)</td><td><span class="stars">★★★☆☆</span></td><td>Перебор, ровный бас, E7</td></tr>
+<tr id="song-pustoy-vokzal"><td class="like-cell"><button class="like" type="button" data-song="pustoy-vokzal" aria-pressed="true" aria-label="В избранное: Моргенштерн — «Пустой вокзал»">♥</button></td><td>19</td><td><strong>Моргенштерн — «Пустой вокзал»</strong></td><td>Вступление и припев: Dm → F → C → G. Куплет и пред-припев: Dm → F → C → Am</td><td>Восьмёрка ↓↑↓↑↓↑↓↑ (или шестёрка)</td><td><span class="stars">★★★☆☆</span></td><td>Малый F, смена Dm–F–C–Am, восьмёрка</td></tr>
+</tbody>
+</table>
+</div>
+
+<h3>Чуть сложнее</h3>
+<div class="table-wrap">
+<table>
+<thead><tr><th class="like-col" scope="col" title="Лайк">♥</th><th style="width:34px">№</th><th>Песня</th><th>Аккорды</th><th>Бой / перебор</th><th>Сложность</th><th>Что тренирует</th></tr></thead>
+<tbody>
+<tr id="song-gruppa-orig"><td class="like-cell"><button class="like" type="button" data-song="gruppa-orig" aria-pressed="false" aria-label="В избранное: Кино — «Группа крови» (оригинал)">♥</button></td><td>20</td><td><strong>Кино — «Группа крови»</strong> (оригинал, с баррэ)</td><td>Куплет: F#m → C#m → F#m → E. Припев: F#m → C#m → Bm → E</td><td>Четвёрка или шестёрка</td><td><span class="stars">★★★★☆</span></td><td>Большое баррэ, быстрая смена F#m–C#m</td></tr>
+<tr id="song-peremen-orig"><td class="like-cell"><button class="like" type="button" data-song="peremen-orig" aria-pressed="false" aria-label="В избранное: Кино — «Перемен» (оригинал)">♥</button></td><td>21</td><td><strong>Кино — «Перемен»</strong> (оригинал)</td><td>Куплет: F#m → A → E → F#m. Припев: Bm → A → E → F#m</td><td>Шестёрка / оригинальный бой</td><td><span class="stars">★★★★☆</span></td><td>Баррэ F#m и Bm, смена на каждом такте</td></tr>
+<tr id="song-pechal"><td class="like-cell"><button class="like" type="button" data-song="pechal" aria-pressed="false" aria-label="В избранное: Кино — «Печаль»">♥</button></td><td>22</td><td><strong>Кино — «Печаль»</strong></td><td>Вступление: D → A → D → A → Bm → A → D → A. Куплет: Bm → A → G → F#m. Припев: A → D → A → D → A → Bm → A → D</td><td>Четвёрка</td><td><span class="stars">★★★★☆</span></td><td>Bm и F#m, смена аккордов в темпе</td></tr>
+<tr id="song-hochesh"><td class="like-cell"><button class="like" type="button" data-song="hochesh" aria-pressed="false" aria-label="В избранное: Земфира — «Хочешь»">♥</button></td><td>23</td><td><strong>Земфира — «Хочешь»</strong></td><td>Куплет: F → Gm → Am → A7. Припев: Dm → Bb → Gm → F → C</td><td>Восьмёрка ↓↑↓↑↓↑↓↑ или ↓↓↑↑↓↓↓↑</td><td><span class="stars">★★★★☆</span></td><td>Баррэ (F, Gm, Bb), сложный ритм</td></tr>
+<tr id="song-polkovniku"><td class="like-cell"><button class="like" type="button" data-song="polkovniku" aria-pressed="false" aria-label="В избранное: Би-2 — «Полковнику никто не пишет»">♥</button></td><td>24</td><td><strong>Би-2 — «Полковнику никто не пишет»</strong></td><td>Куплет: Gm → D# → Cm → D. Припев: Gm → D# → Gm → F</td><td>Восемь ударов вниз ↓↓↓↓↓↓↓↓</td><td><span class="stars">★★★★☆</span></td><td>Баррэ, ровные удары вниз, акценты</td></tr>
+<tr id="song-wonderwall"><td class="like-cell"><button class="like" type="button" data-song="wonderwall" aria-pressed="false" aria-label="В избранное: Oasis — «Wonderwall»">♥</button></td><td>25</td><td><strong>Oasis — «Wonderwall»</strong></td><td>Em7 → G → Dsus4 → A7sus4 (упрощённо: Em → G → D → A)</td><td>Шестёрка или четвёрка</td><td><span class="stars">★★★★☆</span></td><td>Необычные аккорды, синкопы</td></tr>
+<tr id="song-zvezda-orig"><td class="like-cell"><button class="like" type="button" data-song="zvezda-orig" aria-pressed="false" aria-label="В избранное: Кино — «Звезда по имени Солнце» (оригинальный бой)">♥</button></td><td>26</td><td><strong>Кино — «Звезда по имени Солнце»</strong> (оригинальный бой)</td><td>Am → C → Dm → G → Dm → Am</td><td>↓ ↑ X ↑ ↓ ↑ X ↑ (глушение на 2-м и 6-м ударе)</td><td><span class="stars">★★★★☆</span></td><td>Сложный ритм и глушение в быстром темпе</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<!-- ============================ 6. ПЛАН ============================ -->
+<section id="plan">
+<h2>6. Ежедневный план (расписание)</h2>
+
+<p>Каждая неделя — 7 дней. В конце недели — мини-итог. Если пропустил день, не догоняй в один день: просто сдвинь план на день назад.</p>
+
+<h3 id="w1">Неделя 1 — База: посадка, строй, Em и Am, четвёрка, первый перебор</h3>
+<div class="table-wrap">
+<table>
+<thead><tr><th style="width:52px">День</th><th>Тема</th><th>Упражнение</th><th>Песня на практику</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>Посадка, строй, нумерация струн и пальцев</td><td>Настрой тюнером. Играй открытые струны по очереди, слушай чистый звук. 10 раз «вдох-выдох» руками</td><td>— (слушай звук гитары)</td></tr>
+<tr><td>2</td><td>Аккорд Em</td><td>Ставь и снимай Em 20 раз. Ударь по 6 струнам 4 раза, послушай чистоту</td><td>«Пачка сигарет» — играй только Em</td></tr>
+<tr><td>3</td><td>Аккорд Am</td><td>Ставь и снимай Am 20 раз. Переход Em → Am 20 раз</td><td>«Кукушка» — вступление на Am</td></tr>
+<tr><td>4</td><td>Бой «четвёрка» ↓↑↓↑</td><td>5 минут движения без струн (маятник), потом Em и Am четверкой</td><td>«Пачка сигарет» — Em → Am</td></tr>
+<tr><td>5</td><td>Смена аккордов Em ↔ Am под бой</td><td>2 такта Em, 2 такта Am, метроном 60</td><td>«Пачка сигарет» — Em → Am</td></tr>
+<tr><td>6</td><td>Перебор «бас-3-2-1» (p-i-m-a)</td><td>Медленно на Em и Am, потом с закрытыми глазами</td><td>«Кукушка» перебором</td></tr>
+<tr><td>7</td><td><strong>Мини-итог</strong></td><td>Em–Am четверкой 2 минуты без остановки. Запиши себя на телефон</td><td>«Кукушка» — вступление</td></tr>
+</tbody>
+</table>
+</div>
+<p class="summary"><strong>Итог недели.</strong> Освоено: посадка, строй, Em, Am, четвёрка, перебор бас-3-2-1. Повторить: чистый звук Am, ровный бой.</p>
+
+<h3 id="w2">Неделя 2 — C и G, четвёрка с глушением, первая шестёрка</h3>
+<div class="table-wrap">
+<table>
+<thead><tr><th style="width:52px">День</th><th>Тема</th><th>Упражнение</th><th>Песня на практику</th></tr></thead>
+<tbody>
+<tr><td>8</td><td>Аккорд C</td><td>Am → C 30 раз (палец 1 остаётся на месте)</td><td>«Кукушка» — Am → C</td></tr>
+<tr><td>9</td><td>Аккорд G</td><td>C → G 30 раз. Круг Am → C → G → Em</td><td>«Кукушка» — вступление Am → C → G</td></tr>
+<tr><td>10</td><td>Четвёрка с глушением ↓↑X↑</td><td>На Em, потом на круге Am–C–G–Em</td><td>«Крошка моя» — вступление</td></tr>
+<tr><td>11</td><td>Смена аккордов в темпе</td><td>Один такт на аккорд, метроном 60–70: Am → C → G → Em</td><td>«Кукушка» боем</td></tr>
+<tr><td>12</td><td>Шестёрка: ↓—↓↑—↑↓↑</td><td>Только на одном аккорде. Рука не останавливается на паузах</td><td>—</td></tr>
+<tr><td>13</td><td>Шестёрка на круге Am → C → G → Em</td><td>Медленно, метроном 60</td><td>«Кукушка» — вступление шестёркой</td></tr>
+<tr><td>14</td><td><strong>Мини-итог</strong></td><td>Четвёрка и шестёрка по 1 минуте на одном аккорде. Запись</td><td>«Кукушка» — вступление и куплет</td></tr>
+</tbody>
+</table>
+</div>
+<p class="summary"><strong>Итог недели.</strong> Освоено: C, G, четвёрка с глушением, шестёрка. Повторить: глушение и паузы в шестёрке.</p>
+
+<h3 id="w3">Неделя 3 — D и Dm, первые песни целиком</h3>
+<div class="table-wrap">
+<table>
+<thead><tr><th style="width:52px">День</th><th>Тема</th><th>Упражнение</th><th>Песня на практику</th></tr></thead>
+<tbody>
+<tr><td>15</td><td>Аккорд D</td><td>D → G 20 раз. D → Em 20 раз</td><td>«Knockin' on Heaven's Door» — G → D</td></tr>
+<tr><td>16</td><td>Аккорд Dm</td><td>Dm → Am 20 раз. Dm → G 20 раз</td><td>«Кукушка» — куплет Am → G → Dm → Am</td></tr>
+<tr><td>17</td><td>«Группа крови» (простая версия)</td><td>Смена Dm → G и Am → Em</td><td>«Группа крови» — куплет</td></tr>
+<tr><td>18</td><td>«Пачка сигарет»</td><td>Переходы Em → Am → C → D, метроном 70</td><td>«Пачка сигарет» — куплет и припев</td></tr>
+<tr><td>19</td><td>«Perfect»</td><td>G → Em → C → D, три удара вниз на аккорд</td><td>«Perfect» — куплет</td></tr>
+<tr><td>20</td><td>«Кукушка» — куплет и вступление</td><td>Смена Am → G → Dm → Am</td><td>«Кукушка» целиком, кроме припева</td></tr>
+<tr><td>21</td><td><strong>Мини-итог</strong></td><td>Сыграй «Пачка сигарет» целиком четверкой. Повтори все 6 аккордов</td><td>«Пачка сигарет» целиком</td></tr>
+</tbody>
+</table>
+</div>
+<p class="summary"><strong>Итог недели.</strong> Освоено: D, Dm, три песни на уровне куплета. Повторить: чистоту Dm и переход G → Dm.</p>
+
+<h3 id="w4">Неделя 4 — A, E, A7, E7; шестёрка с глушением</h3>
+<div class="table-wrap">
+<table>
+<thead><tr><th style="width:52px">День</th><th>Тема</th><th>Упражнение</th><th>Песня на практику</th></tr></thead>
+<tbody>
+<tr><td>22</td><td>Аккорд A</td><td>A → D 20 раз. A → E 20 раз</td><td>«Knockin' on Heaven's Door» шестёркой</td></tr>
+<tr><td>23</td><td>Аккорд E</td><td>E → Am 30 раз (важная связка)</td><td>«Что такое осень» — Am → E</td></tr>
+<tr><td>24</td><td>A7 и E7</td><td>A → A7, E → E7 по 20 раз</td><td>«Демобилизация» — Am → A7 → Dm</td></tr>
+<tr><td>25</td><td>Шестёрка с глушением ↓X↑↑X↑</td><td>Медленно на Am, потом на Dm</td><td>«Демобилизация»</td></tr>
+<tr><td>26</td><td>«Knockin' on Heaven's Door» целиком</td><td>G → D → Am и G → D → C без остановки</td><td>«Knockin' on Heaven's Door»</td></tr>
+<tr><td>27</td><td>«Демобилизация»</td><td>Am → A7 → Dm → Am → E → Am с глушением</td><td>«Демобилизация»</td></tr>
+<tr><td>28</td><td><strong>Мини-итог</strong></td><td>Все 8 аккордов по кругу. Шестёрка с глушением 1 минуту. Запись</td><td>«Демобилизация» / «Что такое осень» (куплет)</td></tr>
+</tbody>
+</table>
+</div>
+<p class="summary"><strong>Итог недели.</strong> Освоено: A, E, A7, E7, шестёрка с глушением. Повторить: E → Am, ровность глушения.</p>
+
+<h3 id="w5">Неделя 5 — Малое баррэ F</h3>
+<div class="table-wrap">
+<table>
+<thead><tr><th style="width:52px">День</th><th>Тема</th><th>Упражнение</th><th>Песня на практику</th></tr></thead>
+<tbody>
+<tr><td>29</td><td>Постановка малого баррэ</td><td>Палец 1 на 1-й и 2-й струнах, 1-й лад. 10 подходов по 10 секунд</td><td>—</td></tr>
+<tr><td>30</td><td>Аккорд F</td><td>F 20 раз. Am → F и C → F по 20 раз</td><td>«Кукушка» — припев G → F → Am</td></tr>
+<tr><td>31</td><td>«Кукушка» целиком</td><td>Припев G → F → Am, метроном 70</td><td>«Кукушка»</td></tr>
+<tr><td>32</td><td>«Восьмиклассница»</td><td>Am → Em → C → G → F → G → C → Am медленно</td><td>«Восьмиклассница» — куплет</td></tr>
+<tr><td>33</td><td>«Let It Be»</td><td>C → G → Am → F, C → G → F → C</td><td>«Let It Be» — куплет</td></tr>
+<tr><td>34</td><td>Повторение: F, четвёрка, шестёрка</td><td>Круг Am → C → G → F боем и перебором</td><td>Любая песня недели</td></tr>
+<tr><td>35</td><td><strong>Мини-итог</strong></td><td>F держи 1 минуту чисто. Сыграй «Кукушку» целиком. Запись</td><td>«Кукушка»</td></tr>
+</tbody>
+</table>
+</div>
+<p class="summary"><strong>Итог недели.</strong> Освоено: малое баррэ F, две новые песни. Повторить: F → C и F → G без паузы.</p>
+
+<h3 id="w6">Неделя 6 — B7 (H7), бой с басом, смена аккордов в темпе</h3>
+<div class="table-wrap">
+<table>
+<thead><tr><th style="width:52px">День</th><th>Тема</th><th>Упражнение</th><th>Песня на практику</th></tr></thead>
+<tbody>
+<tr><td>36</td><td>Аккорд B7 (H7)</td><td>Em → B7 → Em 20 раз. B7 → Am 20 раз</td><td>«Музыка нас связала» — вступление Em → Am → B7 → Em</td></tr>
+<tr><td>37</td><td>«Музыка нас связала»</td><td>Вступление и куплет: Em → C → B7 → Em → C → D</td><td>«Музыка нас связала» — куплет</td></tr>
+<tr><td>38</td><td>«Крошка моя» (упрощ. Am → Dm → F)</td><td>Шестёрка с глушением на трёх аккордах</td><td>«Крошка моя»</td></tr>
+<tr><td>39</td><td>Бой с басом (Б ↓ ↑ Б ↑ ↓ ↑)</td><td>На Am, C и G. Бас — 5-я или 6-я струна</td><td>«Когда твоя девушка больна» — куплет с басом</td></tr>
+<tr><td>40</td><td>Бой с басом в песне</td><td>G → Em → C → D с басом на «раз»</td><td>«Когда твоя девушка больна»</td></tr>
+<tr><td>41</td><td>Смена аккордов в темпе</td><td>Метроном 80, один такт на аккорд: Em Am C G D Dm A E F B7</td><td>«Музыка нас связала» — припев</td></tr>
+<tr><td>42</td><td><strong>Мини-итог</strong></td><td>10 аккордов по кругу без остановки. Две песни целиком. Запись</td><td>«Музыка нас связала»</td></tr>
+</tbody>
+</table>
+</div>
+<p class="summary"><strong>Итог недели.</strong> Освоено: B7, бой с басом, все 10 базовых аккордов. Повторить: B7 с мизинцем и бас на «раз».</p>
+
+<h3 id="w7">Неделя 7 — Переборы</h3>
+<div class="table-wrap">
+<table>
+<thead><tr><th style="width:52px">День</th><th>Тема</th><th>Упражнение</th><th>Песня на практику</th></tr></thead>
+<tbody>
+<tr><td>43</td><td>«Бас-3-2-1» на разных аккордах</td><td>Am, C (бас 5-я), Em, G (бас 6-я), D, Dm (бас 4-я)</td><td>«Кукушка» перебором</td></tr>
+<tr><td>44</td><td>«Бас-3-2-3-1-3»</td><td>6 нот ровно, метроном 60</td><td>«Let It Be» перебором</td></tr>
+<tr><td>45</td><td>«Бас-3-2-1-2-3»</td><td>6 нот ровно, потом ускорь</td><td>«Perfect» перебором</td></tr>
+<tr><td>46</td><td>«House of the Rising Sun»</td><td>Am → C → D → F → Am → C → E7 перебором в 6/8</td><td>«House of the Rising Sun»</td></tr>
+<tr><td>47</td><td>Перебор + смена аккордов</td><td>Один перебор на аккорд: G → Em → C → D</td><td>«Perfect»</td></tr>
+<tr><td>48</td><td>Смешанный бой с перебором</td><td>Б — 3 — 2 — 1 — ↓ — ↑ на Am, C, Em</td><td>«Кукушка»: куплет перебором</td></tr>
+<tr><td>49</td><td><strong>Мини-итог</strong></td><td>Три перебора подряд без заминки. Одна песня перебором. Запись</td><td>«House of the Rising Sun»</td></tr>
+</tbody>
+</table>
+</div>
+<p class="summary"><strong>Итог недели.</strong> Освоено: 3 перебора, смешанный бой. Повторить: бас на 5-й, 6-й и 4-й струне не путать.</p>
+
+<h3 id="w8">Неделя 8 — Большое баррэ и сложные песни</h3>
+
+<div class="barre-box">
+  <h4>Схемы баррэ: полоска — палец 1 прижимает несколько струн, слева указан лад</h4>
+  <div class="barre-grid">
+    <div class="barre-card">
+      <svg class="diagram" viewBox="0 0 120 132" role="img" aria-label="Схема аккорда F (большое баррэ, 1-й лад)"><use href="#ch-f-big"/></svg>
+      <span class="barre-name">F</span>
+      <span class="barre-note">1-й лад · все 6 струн</span>
+    </div>
+    <div class="barre-card">
+      <svg class="diagram" viewBox="0 0 120 132" role="img" aria-label="Схема аккорда Bm (баррэ на 2-м ладу)"><use href="#ch-bm"/></svg>
+      <span class="barre-name">Bm</span>
+      <span class="barre-note">2-й лад · «Печаль»</span>
+    </div>
+    <div class="barre-card">
+      <svg class="diagram" viewBox="0 0 120 132" role="img" aria-label="Схема аккорда F#m (баррэ на 2-м ладу)"><use href="#ch-fsharp-m"/></svg>
+      <span class="barre-name">F#m</span>
+      <span class="barre-note">2-й лад · «Группа крови»</span>
+    </div>
+    <div class="barre-card">
+      <svg class="diagram" viewBox="0 0 120 132" role="img" aria-label="Схема аккорда C#m (баррэ на 4-м ладу)"><use href="#ch-csharp-m"/></svg>
+      <span class="barre-name">C#m</span>
+      <span class="barre-note">4-й лад · «Группа крови»</span>
+    </div>
+    <div class="barre-card">
+      <svg class="diagram" viewBox="0 0 120 132" role="img" aria-label="Схема аккорда Gm (баррэ на 3-м ладу)"><use href="#ch-gm"/></svg>
+      <span class="barre-name">Gm</span>
+      <span class="barre-note">3-й лад · «Хочешь», «Полковнику…»</span>
+    </div>
+    <div class="barre-card">
+      <svg class="diagram" viewBox="0 0 120 132" role="img" aria-label="Схема аккорда Bb (баррэ на 1-м ладу)"><use href="#ch-bb"/></svg>
+      <span class="barre-name">Bb</span>
+      <span class="barre-note">1-й лад · «Хочешь»</span>
+    </div>
+    <div class="barre-card">
+      <svg class="diagram" viewBox="0 0 120 132" role="img" aria-label="Схема аккорда D# (баррэ на 6-м ладу)"><use href="#ch-dsharp"/></svg>
+      <span class="barre-name">D#</span>
+      <span class="barre-note">6-й лад · «Полковнику никто не пишет»</span>
+    </div>
+    <div class="barre-card">
+      <svg class="diagram" viewBox="0 0 120 132" role="img" aria-label="Схема аккорда Cm (баррэ на 3-м ладу)"><use href="#ch-cm"/></svg>
+      <span class="barre-name">Cm</span>
+      <span class="barre-note">3-й лад · «Полковнику никто не пишет»</span>
+    </div>
+  </div>
+</div>
+
+<div class="table-wrap">
+<table>
+<thead><tr><th style="width:52px">День</th><th>Тема</th><th>Упражнение</th><th>Песня на практику</th></tr></thead>
+<tbody>
+<tr><td>50</td><td>Большое баррэ: F на 1-м ладу</td><td>Палец 1 прижимает все 6 струн. 10 подходов по 10 секунд</td><td>—</td></tr>
+<tr><td>51</td><td>Bm (баррэ на 2-м ладу)</td><td>Bm → A → G 15 раз</td><td>«Печаль» — куплет Bm → A → G → F#m</td></tr>
+<tr><td>52</td><td>F#m (баррэ на 2-м ладу)</td><td>F#m → E 20 раз</td><td>«Группа крови» — F#m → E</td></tr>
+<tr><td>53</td><td>C#m (баррэ на 4-м ладу)</td><td>F#m → C#m 20 раз</td><td>«Группа крови» — F#m → C#m</td></tr>
+<tr><td>54</td><td>«Группа крови» (оригинал)</td><td>Куплет и припев медленно, метроном 60</td><td>«Группа крови»</td></tr>
+<tr><td>55</td><td>«Печаль»</td><td>Куплет Bm → A → G → F#m и припев A → D → A → D</td><td>«Печаль»</td></tr>
+<tr><td>56</td><td><strong>Мини-итог</strong></td><td>F, Bm, F#m, C#m по одному разу чисто. Запись</td><td>«Печаль» / «Группа крови»</td></tr>
+</tbody>
+</table>
+</div>
+<p class="summary"><strong>Итог недели.</strong> Освоено: большое баррэ, песни с баррэ. Повторить: расслабляй кисть после каждого баррэ, не зажимай руку.</p>
+
+<h3 id="w9">Неделя 9 — Перкуссия</h3>
+<div class="table-wrap">
+<table>
+<thead><tr><th style="width:52px">День</th><th>Тема</th><th>Упражнение</th><th>Песня на практику</th></tr></thead>
+<tbody>
+<tr><td>57</td><td>«Бочка» по деке</td><td>2 минуты ударов ладонью по деке под метроном</td><td>—</td></tr>
+<tr><td>58</td><td>«Щелчок» и слэп</td><td>Глуши струны и бей по ним ребром ладони. 2 минуты</td><td>—</td></tr>
+<tr><td>59</td><td>Паттерн 1: ↓ — X — ↑ — Б</td><td>На Em, медленно, счёт раз-и-два-и</td><td>«Перемен» (Em) с бочкой</td></tr>
+<tr><td>60</td><td>Паттерн 3: ↓ ↑ X ↑ + бочка на «раз»</td><td>На Am, потом на круге Am → C → G → Em</td><td>«Перемен»</td></tr>
+<tr><td>61</td><td>Паттерн 2: ↓ X ↑ Б ↓ X ↑ Б</td><td>4/4, метроном 60</td><td>«Звезда по имени Солнце» (упрощ.)</td></tr>
+<tr><td>62</td><td>Перкуссия в песне</td><td>Добавь бочку в «Перемен» и в «Звезду по имени Солнце»</td><td>«Перемен» / «Звезда по имени Солнце»</td></tr>
+<tr><td>63</td><td><strong>Мини-итог</strong></td><td>1 минуту ровно держи паттерн 1. Запись</td><td>«Перемен» с перкуссией</td></tr>
+</tbody>
+</table>
+</div>
+<p class="summary"><strong>Итог недели.</strong> Освоено: бочка, щелчок, слэп, три паттерна. Повторить: ровность, не ускоряй.</p>
+
+<h3 id="w10">Неделя 10 — Сложные и смешанные бои</h3>
+<div class="table-wrap">
+<table>
+<thead><tr><th style="width:52px">День</th><th>Тема</th><th>Упражнение</th><th>Песня на практику</th></tr></thead>
+<tbody>
+<tr><td>64</td><td>Восьмёрка ↓↑↓↑↓↑↓↑</td><td>Ровно, метроном 60, акценты на «раз» и «три»</td><td>«Музыка нас связала» (диско-вариант)</td></tr>
+<tr><td>65</td><td>Восьмёрка с глушением ↓X↑↑↓↑X↑</td><td>На G и C, метроном 60</td><td>«Звезда по имени Солнце»</td></tr>
+<tr><td>66</td><td>Оригинальный бой «Звезды по имени Солнце» ↓↑X↑↓↑X↑</td><td>Медленно на Am, потом на Dm → G</td><td>«Звезда по имени Солнце»</td></tr>
+<tr><td>67</td><td>«Рюмка водки на столе»</td><td>Вступление Am → F → C → E7, куплет C → G → Am → C → Em → Dm → G → C</td><td>«Рюмка водки на столе»</td></tr>
+<tr><td>68</td><td>Смешение: куплет перебором, припев боем</td><td>На «Кукушке» или «Perfect»</td><td>«Кукушка»</td></tr>
+<tr><td>69</td><td>Игра с метрономом 80–90</td><td>Один такт на аккорд, потом два такта на аккорд</td><td>Любая песня недели</td></tr>
+<tr><td>70</td><td><strong>Мини-итог</strong></td><td>Запиши 2 песни. Отметь места срывов</td><td>—</td></tr>
+</tbody>
+</table>
+</div>
+<p class="summary"><strong>Итог недели.</strong> Освоено: восьмёрка, сложное глушение, смешанные техники. Повторить: срывы из записи, медленно.</p>
+
+<h3 id="w11">Неделя 11 — Фингерстайл, слух, песни с баррэ</h3>
+<div class="table-wrap">
+<table>
+<thead><tr><th style="width:52px">День</th><th>Тема</th><th>Упражнение</th><th>Песня на практику</th></tr></thead>
+<tbody>
+<tr><td>71</td><td>Фингерстайл-паттерн A «Качели»</td><td>p — m — a — m — i — m на Am и Em</td><td>«Кукушка» перебором</td></tr>
+<tr><td>72</td><td>Фингерстайл-паттерн C «Перезвон»</td><td>p + a вместе, затем m, i, m на C и G</td><td>«Perfect» фингерстайл</td></tr>
+<tr><td>73</td><td>«Зомби» перебором</td><td>Em → C → G → D перебором «бас-3-2-1»</td><td>«Zombie»</td></tr>
+<tr><td>74</td><td>«Хочешь» (Земфира)</td><td>Куплет F → Gm → Am → A7, припев Dm → Bb → Gm → F → C. Восьмёрка</td><td>«Хочешь»</td></tr>
+<tr><td>75</td><td>«Полковнику никто не пишет»</td><td>Gm → D# → Cm → D; припев Gm → D# → Gm → F. Восемь ударов вниз</td><td>«Полковнику никто не пишет»</td></tr>
+<tr><td>76</td><td>Слух и ритм</td><td>Настрой гитару по слуху: 5-я струна на 5-м ладу = 4-я открытая; 4-я, 5-й лад = 3-я; 3-я, 4-й лад = 2-я; 2-я, 5-й лад = 1-я. Спой аккорд и слушай</td><td>Любая песня: пой вместе с гитарой</td></tr>
+<tr><td>77</td><td><strong>Мини-итог</strong></td><td>Спой и сыграй одну песню целиком. Проверь фингерстайл-паттерн</td><td>«Perfect» / «Кукушка»</td></tr>
+</tbody>
+</table>
+</div>
+<p class="summary"><strong>Итог недели.</strong> Освоено: фингерстайл-паттерны, три новые песни, настройка на слух. Повторить: пение под гитару и ровный бас.</p>
+
+<h3 id="w12">Неделя 12 — Репертуар и итог</h3>
+<div class="table-wrap">
+<table>
+<thead><tr><th style="width:52px">День</th><th>Тема</th><th>Упражнение</th><th>Песня на практику</th></tr></thead>
+<tbody>
+<tr><td>78</td><td>Репетиция блока 1</td><td>«Пачка сигарет» + «Кукушка» подряд, без остановки</td><td>«Пачка сигарет», «Кукушка»</td></tr>
+<tr><td>79</td><td>Репетиция блока 2</td><td>«Что такое осень» (куплет + припев)</td><td>«Что такое осень»</td></tr>
+<tr><td>80</td><td>Репетиция блока 3</td><td>«Восьмиклассница» или «Perfect»</td><td>«Восьмиклассница» / «Perfect»</td></tr>
+<tr><td>81</td><td>Репетиция блока 4</td><td>«Рюмка водки» или «Музыка нас связала»</td><td>«Рюмка водки» / «Музыка нас связала»</td></tr>
+<tr><td>82</td><td>Работа над ошибками</td><td>Самое трудное место играй медленно 3 раза, потом в темпе</td><td>Любая песня</td></tr>
+<tr><td>83</td><td>Запись «мини-концерта»</td><td>Запиши 5 песен на телефон. Слушай и отмечай ошибки</td><td>5 песен репертуара</td></tr>
+<tr><td>84</td><td><strong>Итог курса</strong></td><td>Сравни запись дня 1 и дня 83. Составь план на следующий месяц</td><td>—</td></tr>
+</tbody>
+</table>
+</div>
+<p class="summary"><strong>Итог месяца.</strong> Ты умеешь: 10 аккордов и баррэ, 5–6 боёв, 4 перебора, перкуссию, 5+ песен целиком. План на следующий месяц: 2 новые песни, фингерстайл-композиция, игра с метрономом 90–100, выучить аккорды с баррэ на всех ладах.</p>
+</section>
+
+<!-- ============================ 7. СОВЕТЫ ============================ -->
+<section id="tips">
+<h2>7. Советы и типичные ошибки</h2>
+
+<h3>Посадка и постановка рук</h3>
+<ul>
+  <li>Сиди на стуле без подлокотников. Спина прямая, не сутулься.</li>
+  <li>Поставь левую ногу на подставку или на скамейку. Гриф смотрит вверх под углом примерно 30 градусов.</li>
+  <li>Гитара лежит на правом бедре. Корпус не прижимай к себе сильно: дека должна звучать.</li>
+  <li>Правая рука у розетки. Локоть у края корпуса, кисть свободна, не зажата.</li>
+  <li>Левая рука: большой палец на тыльной стороне грифа, пальцы скруглены, прижимают кончиками.</li>
+  <li>Не смотри на гриф всё время. Учись играть глядя на слух и на руки «боковым зрением».</li>
+</ul>
+
+<h3>Как избежать боли в пальцах</h3>
+<ul>
+  <li>Играй по 10–15 минут с маленькими перерывами. Час подряд в первые недели — слишком много.</li>
+  <li>Нажимай струну ровно у лада и не дави сильнее, чем нужно.</li>
+  <li>Разминай кисти 2 минуты до игры: сожми-разожми кулак, покрути запястьем.</li>
+  <li>Если гитара с высокими струнами и играть трудно, попроси мастера опустить струны. Это лучше, чем терпеть боль.</li>
+  <li>Мозоли на подушечках — норма. Острая боль, жжение, онемение — стоп. Отдохни день-два.</li>
+  <li>Не играй через боль «до мозолей»: кожа не должна трескаться.</li>
+</ul>
+
+<h3>Как заниматься эффективно</h3>
+<ul>
+  <li>Всегда начинай с повторения вчерашнего. 10 минут в начале урока — это закрепление.</li>
+  <li>Играй медленно. Трудное место — 5 раз медленно, потом чуть быстрее. Быстро и с ошибками не даёт прогресса.</li>
+  <li>Используй метроном. Ровный ритм важнее скорости.</li>
+  <li>Ставь маленькую цель на день: «сыграть переход G → Dm 20 раз без паузы». Так видно результат.</li>
+  <li>Заканчивай каждое занятие песней. Так ты слышишь, зачем учишь.</li>
+  <li>Записывай себя раз в неделю. На записи слышны ошибки, которых не слышно в игре.</li>
+  <li>Лучше 20 минут каждый день, чем 2 часа раз в неделю.</li>
+  <li>Если застрял на месте — замедли темп на 20% и поиграй 2 дня.</li>
+</ul>
+
+<h3>Как тренировать слух и ритм</h3>
+<ul>
+  <li>Отбивай ритм ногой и хлопай в ладоши перед игрой. Сначала ритм, потом гитара.</li>
+  <li>Считай вслух: «раз-и-два-и». Без счёта бой рассыпается.</li>
+  <li>Поймёшь ритм песни — спой её под запись. Потом сыграй гитарой.</li>
+  <li>Слушай оригинал и играй вместе с ним. Так учишься темпу и форме песни.</li>
+  <li>Определяй на слух: аккорд звучит весело (мажор: C, G, D, A, E) или грустно (минор: Am, Em, Dm).</li>
+  <li>Настраивай гитару на слух: 5-я струна, 5-й лад звучит как 4-я открытая. И так далее.</li>
+  <li>Подбирай простые мелодии на одной струне (например, «Кузнечик», «В лесу родилась ёлочка»). Это развивает слух.</li>
+</ul>
+
+<h3>Типичные ошибки новичков</h3>
+<ol>
+  <li><strong>Зажимать руку.</strong> Левая кисть каменеет, звук глухой, рука быстро устаёт. Ослабь хват.</li>
+  <li><strong>Ставить пальцы далеко от лада.</strong> Приходится давить сильнее. Ставь ближе к металлической планке.</li>
+  <li><strong>Прижимать струну подушечкой плашмя.</strong> Задеваешь соседние струны. Прижимай кончиком.</li>
+  <li><strong>Бить по всем струнам в Am, C, D, Dm.</strong> Аккорды звучат «грязно». Играй с нужной струны (см. раздел 1).</li>
+  <li><strong>Не ставить палец 3 в Am и C.</strong> Аккорд звучит неполно. Проверяй каждую струну по очереди.</li>
+  <li><strong>Правая рука напряжена.</strong> Удар получается резким и тихим. Двигай рукой как маятник, без зажима.</li>
+  <li><strong>Останавливать руку на паузе в шестёрке.</strong> Ритм ломается. Рука двигается всегда, просто не касается струн.</li>
+  <li><strong>Играть быстро до того, как получилось медленно.</strong> Все ошибки закрепляются. Медленно — потом быстро.</li>
+  <li><strong>Перескакивать на новую песню, не доучив старую.</strong> Учи песню до конца, потом берись за другую.</li>
+  <li><strong>Не настраивать гитару.</strong> Игра в грязи портит слух. Проверяй строй каждый раз.</li>
+  <li><strong>Пропускать повторение.</strong> Без повторения аккорды забываются уже через неделю.</li>
+  <li><strong>Бояться F и баррэ.</strong> F не получается сразу: это нормально. Тренируй по 10 секунд много раз в день.</li>
+  <li><strong>Спешить с баррэ.</strong> Сначала малое F, через 3–4 недели большое. Баррэ требует силы, а она приходит со временем.</li>
+  <li><strong>Играть по 2 часа в воскресенье.</strong> Лучше по 20–30 минут в день.</li>
+  <li><strong>Не записывать себя.</strong> Без записи кажется, что всё звучит хорошо, а потом на записи слышны срывы.</li>
+</ol>
+
+<h3>Что дальше</h3>
+<p>Файл открывается двойным щелчком в любом браузере, интернет для него не нужен. План можно распечатать (Ctrl+P) и отмечать пройденные дни на бумаге.</p>
+</section>
+
+<footer>План обучения гитаре · 3 месяца · 1 час в день · 84 занятия</footer>
+
+</main>
+<div class="metro" id="metro">
+  <button class="metro-toggle" id="metroToggle" type="button" aria-expanded="false" aria-controls="metroPanel">♩ Метроном</button>
+  <div class="metro-panel" id="metroPanel" hidden>
+    <div class="metro-row">
+      <button type="button" class="metro-step" id="metroMinus" aria-label="Медленнее">−</button>
+      <input type="range" id="metroRange" min="40" max="200" step="1" value="80" aria-label="Темп: ударов в минуту">
+      <button type="button" class="metro-step" id="metroPlus" aria-label="Быстрее">+</button>
+      <output class="metro-bpm" id="metroBpm" for="metroRange">80</output>
+      <span class="metro-unit">уд/мин</span>
+    </div>
+    <div class="metro-row">
+      <label class="metro-field">Долей в такте
+        <select id="metroBeats">
+          <option value="2">2</option>
+          <option value="3">3</option>
+          <option value="4" selected>4</option>
+          <option value="6">6</option>
+        </select>
+      </label>
+      <label class="metro-check"><input type="checkbox" id="metroAccent" checked> Акцент на 1-й доле</label>
+    </div>
+    <div class="metro-row metro-row-play">
+      <button type="button" class="metro-start" id="metroStart">▶ Старт</button>
+      <div class="metro-dots" id="metroDots" aria-hidden="true"></div>
+    </div>
+    <p class="metro-hint">Темп метронома используется и при прослушивании песен.</p>
+  </div>
+</div>
+<div class="song-modal" id="songModal" hidden>
+  <div class="song-modal-backdrop" data-close-modal></div>
+  <div class="song-modal-card" role="dialog" aria-modal="true" aria-labelledby="songModalTitle">
+    <button class="song-modal-close" type="button" aria-label="Закрыть" title="Закрыть" data-close-modal>✕</button>
+    <h3 class="song-modal-title" id="songModalTitle"></h3>
+    <p class="song-modal-meta" id="songModalMeta"></p>
+    <div class="song-section">
+      <h4>Бой / перебор</h4>
+      <p class="song-strum" id="songModalStrum"></p>
+    </div>
+    <div class="song-section">
+      <h4>Аккорды песни</h4>
+      <div class="song-chords" id="songModalChords"></div>
+    </div>
+    <div class="song-section">
+      <h4>Аккорды по частям песни</h4>
+      <div class="song-parts" id="songModalParts"></div>
+    </div>
+    <p class="song-note" id="songModalNote" hidden></p>
+    <div class="song-modal-actions">
+      <button type="button" class="song-jump song-play" id="songModalPlay" data-song="">▶ Послушать аккорды</button>
+      <label class="song-tone" for="songTone">Звук гитары
+        <select id="songTone">
+          <option value="classical">Классическая акустика (6 струн)</option>
+          <option value="electric">Электро (6 струн)</option>
+        </select>
+      </label>
+      <label class="song-tone" for="songPart">Часть песни
+        <select id="songPart"></select>
+      </label>
+      <label class="song-check"><input type="checkbox" id="songLoop"> Повторять по кругу</label>
+      <a class="song-jump" id="songModalText" target="_blank" rel="noopener noreferrer">Полный текст с аккордами ↗</a>
+      <button type="button" class="song-jump" id="songModalJump">Показать в таблице</button>
+    </div>
+    <p class="song-audio-hint">Демо играет аккорды песни синтезированным звуком в темпе метронома. Выберите звук гитары и часть песни: вступление, куплет или припев. Включите «Повторять по кругу», чтобы учить одну часть. Это не запись исполнителя, а подсказка ритма и смены аккордов.</p>
+    <p class="song-legal" id="songModalLegal"></p>
+  </div>
+</div>
+<button class="to-top" id="toTop" type="button" aria-label="Наверх страницы" title="Наверх" hidden>↑</button>
+<script>
+(function () {
+  var STORAGE_KEY = 'guitar-plan-likes-v1';
+  var DEFAULT_LIKES = ['pachka', 'kota', 'el-problemo', 'pustoy-vokzal'];
+  var tableRows = Array.prototype.slice.call(document.querySelectorAll('tr[id^="song-"]'));
+  var rows = {};
+  var order = [];
+  tableRows.forEach(function (row) {
+    var key = row.id.replace(/^song-/, '');
+    rows[key] = row;
+    order.push(key);
+  });
+
+  function load() {
+    try {
+      var raw = null;
+      try { raw = localStorage.getItem(STORAGE_KEY); } catch (e1) { raw = null; }
+      if (!raw) return DEFAULT_LIKES.slice();
+      var arr = JSON.parse(raw);
+      if (Array.isArray(arr)) return arr.filter(function (k) { return rows[k]; });
+    } catch (e2) {}
+    return DEFAULT_LIKES.slice();
+  }
+  var liked = {};
+  load().forEach(function (k) { liked[k] = true; });
+
+  function save() {
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(order.filter(function (k) { return liked[k]; })));
+    } catch (e) {}
+  }
+
+  var favList = document.getElementById('favList');
+  var favEmpty = document.getElementById('favEmpty');
+  var favCount = document.getElementById('favCount');
+  var topFavList = document.getElementById('topFavList');
+  var topFavEmpty = document.getElementById('topFavEmpty');
+  var topFavCount = document.getElementById('topFavCount');
+  var topAllList = document.getElementById('topAllList');
+  var tabLikesCount = document.getElementById('tabLikesCount');
+  var tabAllCount = document.getElementById('tabAllCount');
+
+  function cellText(row, i) {
+    var c = row.cells[i];
+    return c ? c.textContent.trim() : '';
+  }
+
+  function makeCard(key) {
+    var row = rows[key];
+    var card = document.createElement('div');
+    card.className = 'fav-item';
+
+    var titleWrap = document.createElement('div');
+    titleWrap.className = 'fav-title';
+    var link = document.createElement('a');
+    link.href = '#' + row.id;
+    link.textContent = cellText(row, 2);
+    titleWrap.appendChild(link);
+
+    var remove = document.createElement('button');
+    remove.type = 'button';
+    remove.className = 'fav-remove';
+    remove.textContent = 'Убрать ♥';
+    remove.dataset.song = key;
+    remove.setAttribute('aria-label', 'Убрать из избранного: ' + cellText(row, 2));
+
+    var meta = document.createElement('div');
+    meta.className = 'fav-meta';
+    meta.textContent = 'Аккорды: ' + cellText(row, 3) + ' · Бой: ' + cellText(row, 4) + ' · Сложность: ' + cellText(row, 5);
+
+    card.appendChild(titleWrap);
+    card.appendChild(remove);
+    card.appendChild(meta);
+    return card;
+  }
+
+  function fillFav(container, keys) {
+    container.innerHTML = '';
+    keys.forEach(function (k) { container.appendChild(makeCard(k)); });
+  }
+
+  function buildAllList() {
+    if (!topAllList) return;
+    order.forEach(function (key) {
+      var row = rows[key];
+      var item = document.createElement('div');
+      item.className = 'all-item';
+
+      var link = document.createElement('a');
+      link.className = 'all-title';
+      link.href = '#' + row.id;
+      link.textContent = cellText(row, 1) + '. ' + cellText(row, 2);
+
+      var like = document.createElement('button');
+      like.className = 'like';
+      like.type = 'button';
+      like.dataset.song = key;
+      like.setAttribute('aria-pressed', 'false');
+      like.setAttribute('aria-label', 'В избранное: ' + cellText(row, 2));
+      like.textContent = '♥';
+
+      var meta = document.createElement('div');
+      meta.className = 'all-meta';
+      meta.textContent = 'Аккорды: ' + cellText(row, 3) + ' · Бой: ' + cellText(row, 4) + ' · Сложность: ' + cellText(row, 5);
+
+      item.appendChild(link);
+      item.appendChild(like);
+      item.appendChild(meta);
+      topAllList.appendChild(item);
+    });
+  }
+
+  var CHORD_SVG = {
+    'Em': 'ch-em', 'Am': 'ch-am', 'C': 'ch-c', 'G': 'ch-g', 'D': 'ch-d', 'Dm': 'ch-dm',
+    'A': 'ch-a', 'E': 'ch-e', 'F': 'ch-f', 'B7': 'ch-b7', 'A7': 'ch-a7', 'E7': 'ch-e7',
+    'Bm': 'ch-bm', 'F#m': 'ch-fsharp-m', 'C#m': 'ch-csharp-m', 'Gm': 'ch-gm', 'Bb': 'ch-bb',
+    'D#': 'ch-dsharp', 'Cm': 'ch-cm'
+  };
+
+  var SONG_DATA = {
+    'pachka': { parts: [
+      { name: 'Вступление', chords: ['Am', 'C', 'D', 'Em'] },
+      { name: 'Куплет', chords: ['Em', 'Am', 'C', 'D', 'Em'] },
+      { name: 'Припев', chords: ['Am', 'C', 'D', 'Em'] }
+    ] },
+    'devushka': { parts: [
+      { name: 'Куплет', chords: ['G', 'Em', 'C', 'D'] },
+      { name: 'Припев', chords: ['C', 'D', 'G', 'Em'] }
+    ] },
+    'kukushka': { parts: [
+      { name: 'Вступление', chords: ['Am', 'C', 'G'] },
+      { name: 'Куплет', chords: ['Am', 'G', 'Dm', 'Am'] },
+      { name: 'Припев', chords: ['G', 'F', 'Am'] }
+    ] },
+    'gruppa-prost': { parts: [
+      { name: 'Куплет', chords: ['Am', 'Em', 'Am', 'G'] },
+      { name: 'Припев', chords: ['Am', 'Em', 'Dm', 'G'] }
+    ] },
+    'knockin': { parts: [
+      { name: 'Куплет, 1-я половина', chords: ['G', 'D', 'Am'] },
+      { name: 'Куплет, 2-я половина', chords: ['G', 'D', 'C'] }
+    ] },
+    'perfect': { parts: [
+      { name: 'Куплет и припев', chords: ['G', 'Em', 'C', 'D'] }
+    ], note: 'Каподастр на 1-м ладу.' },
+    'kroshka': { parts: [
+      { name: 'Куплет (упрощённо в Am)', chords: ['Am', 'Dm', 'F'] }
+    ], note: 'Оригинал звучит в Bm с баррэ.' },
+    'zombie': { parts: [
+      { name: 'Куплет и припев', chords: ['Em', 'C', 'G', 'D'] }
+    ] },
+    'kota': { parts: [
+      { name: 'Вступление', chords: ['C', 'Am', 'Em', 'G'] },
+      { name: 'Куплет', chords: ['C', 'Am', 'Em', 'G'] },
+      { name: 'Припев', chords: ['C', 'Am', 'Em', 'G'] }
+    ], note: 'Каподастр на 4-м ладу, аккорды — формы C, Am, Em, G. Оригинал без каподастра: E → C#m → G#m → B (с баррэ).' },
+    'el-problemo': { parts: [
+      { name: 'Припев', chords: ['Am', 'Dm'] },
+      { name: 'Куплет', chords: ['Am', 'Dm'] }
+    ], note: 'Трек читается речитативом: подходит четвёрка или бой с басом.' },
+    'vosmiklassnitsa': { parts: [
+      { name: 'Куплет', chords: ['Am', 'Em', 'C', 'G', 'F', 'G', 'C', 'Am'] },
+      { name: 'Припев', chords: ['F', 'G', 'C', 'Am'] }
+    ], note: 'F — малое баррэ.' },
+    'zvezda': { parts: [
+      { name: 'Куплет', chords: ['Am', 'C', 'Dm', 'G', 'Dm', 'Am'] }
+    ], note: 'Упрощённый вариант: шестёрка. Оригинальный бой: ↓ ↑ X ↑ ↓ ↑ X ↑.' },
+    'peremen': { parts: [
+      { name: 'Куплет', chords: ['Em', 'G', 'D', 'Em'] },
+      { name: 'Припев', chords: ['Am', 'G', 'D', 'Em'] }
+    ], note: 'Версия в Em без баррэ.' },
+    'osen': { parts: [
+      { name: 'Куплет', chords: ['Am', 'E', 'Am', 'A7', 'Dm', 'E', 'Am', 'F', 'Dm', 'E', 'Am'] },
+      { name: 'Припев', chords: ['Am', 'F', 'Dm', 'E'] }
+    ], note: 'F — малое баррэ.' },
+    'demobilizatsiya': { parts: [
+      { name: 'Куплет', chords: ['Am', 'A7', 'Dm', 'Am', 'E', 'Am'] }
+    ] },
+    'muzyka': { parts: [
+      { name: 'Вступление', chords: ['Em', 'Am', 'B7', 'Em'] },
+      { name: 'Куплет', chords: ['Em', 'C', 'B7', 'Em', 'C', 'D', 'Am', 'D', 'G', 'B7', 'Em', 'C', 'B7'] },
+      { name: 'Припев', chords: ['Em', 'Am', 'B7', 'Em', 'Am', 'B7', 'C', 'G', 'Am', 'B7', 'Em'] }
+    ] },
+    'ryumka': { parts: [
+      { name: 'Вступление', chords: ['Am', 'F', 'C', 'E7'] },
+      { name: 'Куплет', chords: ['C', 'G', 'Am', 'C', 'Em', 'Dm', 'G', 'C'] },
+      { name: 'Припев', chords: ['Am', 'C', 'E7', 'Am'] }
+    ], note: 'F — малое баррэ.' },
+    'rising-sun': { parts: [
+      { name: 'Куплет', chords: ['Am', 'C', 'D', 'F', 'Am', 'C', 'E7'] }
+    ], note: 'Перебор «бас-3-2-1-2-3», размер 6/8. F — малое баррэ.' },
+    'pustoy-vokzal': { parts: [
+      { name: 'Вступление', chords: ['Dm', 'F', 'C', 'G'] },
+      { name: 'Куплет', chords: ['Dm', 'F', 'C', 'Am'] },
+      { name: 'Пред-припев', chords: ['Dm', 'F', 'C', 'Am'] },
+      { name: 'Припев', chords: ['Dm', 'F', 'C', 'G'] }
+    ], note: 'В части разборов вместо Dm и Am — Dm7 и Am7.' },
+    'gruppa-orig': { parts: [
+      { name: 'Куплет', chords: ['F#m', 'C#m', 'F#m', 'E'] },
+      { name: 'Припев', chords: ['F#m', 'C#m', 'Bm', 'E'] }
+    ], note: 'Баррэ: F#m и Bm на 2-м ладу, C#m на 4-м.' },
+    'peremen-orig': { parts: [
+      { name: 'Куплет', chords: ['F#m', 'A', 'E', 'F#m'] },
+      { name: 'Припев', chords: ['Bm', 'A', 'E', 'F#m'] }
+    ], note: 'Баррэ: F#m и Bm на 2-м ладу.' },
+    'pechal': { parts: [
+      { name: 'Вступление', chords: ['D', 'A', 'D', 'A', 'Bm', 'A', 'D', 'A'] },
+      { name: 'Куплет', chords: ['Bm', 'A', 'G', 'F#m'] },
+      { name: 'Припев', chords: ['A', 'D', 'A', 'D', 'A', 'Bm', 'A', 'D'] }
+    ], note: 'Баррэ: Bm и F#m на 2-м ладу.' },
+    'hochesh': { parts: [
+      { name: 'Куплет', chords: ['F', 'Gm', 'Am', 'A7'] },
+      { name: 'Припев', chords: ['Dm', 'Bb', 'Gm', 'F', 'C'] }
+    ], note: 'Баррэ: Bb на 1-м ладу, Gm на 3-м. F можно играть малым баррэ.' },
+    'polkovniku': { parts: [
+      { name: 'Куплет', chords: ['Gm', 'D#', 'Cm', 'D'] },
+      { name: 'Припев', chords: ['Gm', 'D#', 'Gm', 'F'] }
+    ], note: 'Баррэ: Gm на 3-м ладу, Cm на 3-м, D# на 6-м.' },
+    'wonderwall': { parts: [
+      { name: 'Куплет и припев (упрощённо)', chords: ['Em', 'G', 'D', 'A'] }
+    ], note: 'Полный вариант: Em7 → G → Dsus4 → A7sus4.' },
+    'zvezda-orig': { parts: [
+      { name: 'Куплет', chords: ['Am', 'C', 'Dm', 'G', 'Dm', 'Am'] }
+    ], note: 'Бой: ↓ ↑ X ↑ ↓ ↑ X ↑ (глушение на 2-м и 6-м ударе).' }
+  };
+
+  function highlightChord(partNo, chordIdx) {
+    if (!modalParts) return;
+    Array.prototype.forEach.call(modalParts.querySelectorAll('.chord-chip'), function (chip) {
+      chip.classList.toggle('on', partNo > 0 && chip.dataset.part === String(partNo) && chip.dataset.chord === String(chordIdx));
+    });
+  }
+
+  function updatePartHighlight() {
+    if (!modalParts) return;
+    var pick = partSelect ? partSelect.value : '0';
+    Array.prototype.forEach.call(modalParts.children, function (box) {
+      box.classList.toggle('active', pick === '0' || box.dataset.part === pick);
+    });
+  }
+
+  var modal = document.getElementById('songModal');
+  var modalTitle = document.getElementById('songModalTitle');
+  var modalMeta = document.getElementById('songModalMeta');
+  var modalStrum = document.getElementById('songModalStrum');
+  var modalChords = document.getElementById('songModalChords');
+  var modalParts = document.getElementById('songModalParts');
+  var modalNote = document.getElementById('songModalNote');
+  var modalLegal = document.getElementById('songModalLegal');
+  var modalText = document.getElementById('songModalText');
+  var AKKORDS_LINKS = {
+    'pachka': 'https://akkords.pro/songs/kino/pachka-sigaret/',
+    'devushka': 'https://akkords.pro/songs/kino/kogda-tvoya-devushka-bolna/',
+    'kukushka': 'https://akkords.pro/songs/kino/kukushka/',
+    'gruppa-prost': 'https://akkords.pro/songs/kino/gruppa-krovi/',
+    'gruppa-orig': 'https://akkords.pro/songs/kino/gruppa-krovi/',
+    'vosmiklassnitsa': 'https://akkords.pro/songs/kino/vosmiklassnica/',
+    'zvezda': 'https://akkords.pro/songs/kino/zvezda-po-imeni-solnce/',
+    'zvezda-orig': 'https://akkords.pro/songs/kino/zvezda-po-imeni-solnce/',
+    'peremen': 'https://akkords.pro/songs/kino/peremen/',
+    'peremen-orig': 'https://akkords.pro/songs/kino/peremen/'
+  };
+  var modalJump = document.getElementById('songModalJump');
+  var modalPlay = document.getElementById('songModalPlay');
+  var partSelect = document.getElementById('songPart');
+  var loopBox = document.getElementById('songLoop');
+  var lastFocus = null;
+
+  function chordDiagramSvg(chord) {
+    var svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+    svg.setAttribute('class', 'diagram');
+    svg.setAttribute('viewBox', '0 0 120 132');
+    svg.setAttribute('role', 'img');
+    svg.setAttribute('aria-label', 'Схема аккорда ' + chord);
+    var sym = CHORD_SVG[chord];
+    if (sym) {
+      var use = document.createElementNS('http://www.w3.org/2000/svg', 'use');
+      use.setAttribute('href', '#' + sym);
+      svg.appendChild(use);
+    }
+    return svg;
+  }
+
+  function openSong(key) {
+    var row = rows[key];
+    var data = SONG_DATA[key];
+    if (!row || !data || !modal) return;
+    var title = cellText(row, 2);
+
+    modalTitle.textContent = title;
+    modalMeta.textContent = '';
+    var stars = document.createElement('span');
+    stars.className = 'song-meta-stars';
+    stars.textContent = cellText(row, 5);
+    modalMeta.appendChild(stars);
+    modalMeta.appendChild(document.createTextNode('Что тренирует: ' + cellText(row, 6)));
+    modalStrum.textContent = cellText(row, 4);
+
+    modalChords.textContent = '';
+    var seen = {};
+    data.parts.forEach(function (part) {
+      part.chords.forEach(function (ch) {
+        if (seen[ch]) return;
+        seen[ch] = true;
+        var card = document.createElement('div');
+        card.className = 'song-chord';
+        card.appendChild(chordDiagramSvg(ch));
+        var name = document.createElement('span');
+        name.className = 'song-chord-name';
+        name.textContent = ch;
+        card.appendChild(name);
+        modalChords.appendChild(card);
+      });
+    });
+
+    modalParts.textContent = '';
+    data.parts.forEach(function (part, pi) {
+      var box = document.createElement('div');
+      box.className = 'song-part';
+      box.dataset.part = String(pi + 1);
+      var nm = document.createElement('div');
+      nm.className = 'song-part-name';
+      nm.textContent = part.name;
+      box.appendChild(nm);
+      var prog = document.createElement('div');
+      prog.className = 'song-prog';
+      part.chords.forEach(function (ch, ci) {
+        if (ci > 0) {
+          var arr = document.createElement('span');
+          arr.className = 'arrow';
+          arr.textContent = '→';
+          prog.appendChild(arr);
+        }
+        var chip = document.createElement('span');
+        chip.className = 'chord-chip';
+        chip.textContent = ch;
+        chip.dataset.part = String(pi + 1);
+        chip.dataset.chord = String(ci);
+        prog.appendChild(chip);
+      });
+      box.appendChild(prog);
+      box.addEventListener('click', function () {
+        if (!partSelect) return;
+        if (partSelect.value !== this.dataset.part) {
+          partSelect.value = this.dataset.part;
+          partSelect.dispatchEvent(new Event('change', { bubbles: true }));
+        }
+      });
+      modalParts.appendChild(box);
+    });
+
+    if (data.note) {
+      modalNote.textContent = data.note;
+      modalNote.hidden = false;
+    } else {
+      modalNote.hidden = true;
+      modalNote.textContent = '';
+    }
+
+    if (modalJump) modalJump.dataset.song = key;
+    if (modalPlay) modalPlay.dataset.song = key;
+    if (partSelect) {
+      partSelect.textContent = '';
+      var allOpt = document.createElement('option');
+      allOpt.value = '0';
+      allOpt.textContent = 'Вся песня';
+      partSelect.appendChild(allOpt);
+      data.parts.forEach(function (part, i) {
+        var o = document.createElement('option');
+        o.value = String(i + 1);
+        o.textContent = part.name;
+        partSelect.appendChild(o);
+      });
+      partSelect.value = '0';
+    }
+    updatePartHighlight();
+    var direct = AKKORDS_LINKS[key];
+    var textUrl = direct || ('https://www.google.com/search?q=' + encodeURIComponent(title + ' текст песни аккорды'));
+    if (modalText) {
+      modalText.href = textUrl;
+      modalText.textContent = direct ? 'Полный текст с аккордами на akkords.pro ↗' : 'Найти полный текст песни ↗';
+    }
+    if (modalLegal) {
+      modalLegal.textContent = 'Полный текст песни защищён авторским правом, поэтому здесь он не приведён. ';
+      var lyricLink = document.createElement('a');
+      lyricLink.href = textUrl;
+      lyricLink.target = '_blank';
+      lyricLink.rel = 'noopener noreferrer';
+      lyricLink.textContent = direct ? 'Открыть текст и аккорды на akkords.pro в новой вкладке' : 'Найти текст песни в интернете';
+      modalLegal.appendChild(lyricLink);
+    }
+
+    lastFocus = document.activeElement;
+    modal.hidden = false;
+    document.body.classList.add('modal-open');
+    var closeBtn = modal.querySelector('.song-modal-close');
+    if (closeBtn) closeBtn.focus();
+  }
+
+  function closeSong() {
+    if (!modal || modal.hidden) return;
+    stopDemo();
+    modal.hidden = true;
+    document.body.classList.remove('modal-open');
+    if (lastFocus && lastFocus.focus) lastFocus.focus();
+  }
+
+  if (modal) {
+    modal.addEventListener('click', function (e) {
+      var t = e.target;
+      if (!t || !t.closest) return;
+      if (t.closest('[data-close-modal]')) { closeSong(); return; }
+      var playBtn = t.closest('#songModalPlay');
+      if (playBtn) {
+        if (playState && playState.key === playBtn.dataset.song) stopDemo();
+        else playSongDemo(playBtn.dataset.song);
+        return;
+      }
+      var jump = t.closest('#songModalJump');
+      if (jump) {
+        var key = jump.dataset.song;
+        closeSong();
+        var row = rows[key];
+        if (row) {
+          row.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          flashRow(row);
+        }
+      }
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' || e.key === 'Esc') closeSong();
+    });
+  }
+
+  function render() {
+    var keys = order.filter(function (k) { return liked[k]; });
+    Array.prototype.forEach.call(document.querySelectorAll('.like'), function (btn) {
+      var on = !!liked[btn.dataset.song];
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.title = on ? 'Убрать из избранного' : 'В избранное';
+    });
+    fillFav(favList, keys);
+    if (topFavList) fillFav(topFavList, keys);
+    favEmpty.hidden = keys.length > 0;
+    if (topFavEmpty) topFavEmpty.hidden = keys.length > 0;
+    favCount.textContent = keys.length ? '— ' + keys.length : '';
+    if (topFavCount) topFavCount.textContent = '— ' + keys.length;
+    if (tabLikesCount) tabLikesCount.textContent = String(keys.length);
+    if (tabAllCount) tabAllCount.textContent = String(order.length);
+  }
+
+  function flashRow(row) {
+    if (!row) return;
+    row.classList.remove('flash');
+    void row.offsetWidth;
+    row.classList.add('flash');
+    setTimeout(function () { row.classList.remove('flash'); }, 1600);
+  }
+
+  var currentTab = null;
+  var tabButtons = Array.prototype.slice.call(document.querySelectorAll('.tab'));
+
+  function setTab(name) {
+    currentTab = currentTab === name ? null : name;
+    tabButtons.forEach(function (b) {
+      b.setAttribute('aria-selected', b.dataset.tab === currentTab ? 'true' : 'false');
+    });
+    ['likes', 'all'].forEach(function (n) {
+      var p = document.getElementById('panel-' + n);
+      if (p) p.hidden = (currentTab !== n);
+    });
+    if (!currentTab) return;
+    var bar = document.querySelector('.topbar');
+    var offset = bar ? bar.offsetHeight : 0;
+    var panel = document.getElementById('panel-' + currentTab);
+    var top = panel.getBoundingClientRect().top + window.pageYOffset - offset - 6;
+    window.scrollTo({ top: Math.max(0, top), behavior: 'smooth' });
+  }
+
+  document.addEventListener('click', function (e) {
+    var t = e.target;
+    if (!t || !t.closest) return;
+
+    var likeBtn = t.closest('.like');
+    if (likeBtn) {
+      var key = likeBtn.dataset.song;
+      if (rows[key]) {
+        liked[key] = !liked[key];
+        save();
+        render();
+      }
+      return;
+    }
+
+    var removeBtn = t.closest('.fav-remove');
+    if (removeBtn) {
+      var rkey = removeBtn.dataset.song;
+      if (rows[rkey]) {
+        liked[rkey] = false;
+        save();
+        render();
+      }
+      return;
+    }
+
+    var tabBtn = t.closest('.tab');
+    if (tabBtn) { setTab(tabBtn.dataset.tab); return; }
+
+    var link = t.closest('a[href^="#song-"]');
+    if (link) {
+      e.preventDefault();
+      openSong(link.getAttribute('href').slice(1).replace(/^song-/, ''));
+      return;
+    }
+
+    var row = t.closest('tr[id^="song-"]');
+    if (row) {
+      openSong(row.id.replace(/^song-/, ''));
+    }
+  });
+
+  var toTop = document.getElementById('toTop');
+  if (toTop) {
+    var updateToTop = function () {
+      var y = window.pageYOffset || document.documentElement.scrollTop || 0;
+      toTop.hidden = y < 400;
+    };
+    window.addEventListener('scroll', updateToTop, { passive: true });
+    toTop.addEventListener('click', function () {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+    updateToTop();
+  }
+
+  /* ---------- Звук: метроном и демо-проигрывание аккордов ---------- */
+  var AC = null;
+  var bpm = 80;
+  var beatsPerBar = 4;
+  var accentFirst = true;
+  var noteCache = {};
+  var noiseBuffer = null;
+  var playState = null;
+  var TONE_KEY = 'guitar-plan-tone-v1';
+  var tone = 'classical';
+  try {
+    var savedTone = localStorage.getItem(TONE_KEY);
+    if (savedTone === 'classical' || savedTone === 'electric') tone = savedTone;
+  } catch (eTone) {}
+
+  function getAC() {
+    var Ctx = window.AudioContext || window.webkitAudioContext;
+    if (!Ctx) return null;
+    if (!AC) {
+      try { AC = new Ctx(); } catch (e) { return null; }
+    }
+    if (AC.state === 'suspended' && AC.resume) {
+      try { AC.resume(); } catch (e2) {}
+    }
+    return AC;
+  }
+
+  function scheduleClick(ac, dest, time, accent) {
+    var osc = ac.createOscillator();
+    var gain = ac.createGain();
+    osc.type = 'square';
+    osc.frequency.value = accent ? 1250 : 800;
+    gain.gain.setValueAtTime(0.0001, time);
+    gain.gain.exponentialRampToValueAtTime(accent ? 0.26 : 0.16, time + 0.002);
+    gain.gain.exponentialRampToValueAtTime(0.0001, time + 0.055);
+    osc.connect(gain);
+    gain.connect(dest);
+    osc.start(time);
+    osc.stop(time + 0.075);
+    return osc;
+  }
+
+  function pluckBuffer(ac, midi) {
+    var kind = tone;
+    var key = midi + '@' + ac.sampleRate + '@' + kind;
+    if (noteCache[key]) return noteCache[key];
+    var elec = kind === 'electric';
+    var freq = 440 * Math.pow(2, (midi - 69) / 12);
+    var sr = ac.sampleRate;
+    var N = Math.max(2, Math.round(sr / freq));
+    var len = Math.floor(sr * (elec ? 2.0 : 1.3));
+    var buf = ac.createBuffer(1, len, sr);
+    var data = buf.getChannelData(0);
+    var ring = new Float32Array(N);
+    var i, prev = 0, r;
+    /* электро звучит ярче: меньше сглаживания в начале струны */
+    var mix = elec ? 0.32 : 0.72;
+    for (i = 0; i < N; i++) {
+      r = Math.random() * 2 - 1;
+      prev = prev * mix + r * (1 - mix);
+      ring[i] = prev;
+    }
+    /* электро тянется дольше: меньше затухание */
+    var damp = elec ? 0.9965 : 0.9905;
+    var idx = 0;
+    for (i = 0; i < len; i++) {
+      var cur = ring[idx];
+      var nxt = ring[(idx + 1) % N];
+      data[i] = cur * 0.85;
+      ring[idx] = (cur + nxt) * 0.5 * damp;
+      idx = (idx + 1) % N;
+    }
+    noteCache[key] = buf;
+    return buf;
+  }
+
+  function driveCurve(amount) {
+    var n = 1024;
+    var curve = new Float32Array(n);
+    for (var i = 0; i < n; i++) {
+      var x = (i / (n - 1)) * 2 - 1;
+      curve[i] = Math.tanh(x * amount) / Math.tanh(amount);
+    }
+    return curve;
+  }
+
+  /* Цепочка эффектов под выбранный звук. Возвращает узлы, чтобы потом отключить их. */
+  function buildToneChain(ac, master, kind) {
+    var nodes = [master];
+    var last = master;
+    function add(type, props) {
+      var f = ac.createBiquadFilter();
+      f.type = type;
+      for (var k in props) f[k].value = props[k];
+      last.connect(f);
+      nodes.push(f);
+      last = f;
+    }
+    if (kind === 'electric') {
+      add('highpass', { frequency: 100, Q: 0.7 });
+      var shaper = ac.createWaveShaper();
+      shaper.curve = driveCurve(2.6);
+      shaper.oversample = '2x';
+      last.connect(shaper);
+      nodes.push(shaper);
+      last = shaper;
+      add('lowpass', { frequency: 4300, Q: 0.8 });
+      add('peaking', { frequency: 2600, Q: 1.2, gain: 3 });
+      var trim = ac.createGain();
+      trim.gain.value = 0.7;
+      last.connect(trim);
+      nodes.push(trim);
+      last = trim;
+    } else {
+      add('peaking', { frequency: 190, Q: 1.1, gain: 4 });
+      add('lowpass', { frequency: 3000, Q: 0.7 });
+    }
+    last.connect(ac.destination);
+    return nodes;
+  }
+
+  function getNoise(ac) {
+    if (noiseBuffer && noiseBuffer.sampleRate === ac.sampleRate) return noiseBuffer;
+    var sr = ac.sampleRate;
+    var len = Math.floor(sr * 0.09);
+    var buf = ac.createBuffer(1, len, sr);
+    var d = buf.getChannelData(0);
+    var prev = 0;
+    for (var i = 0; i < len; i++) {
+      var env = Math.pow(1 - i / len, 3);
+      prev = prev * 0.7 + (Math.random() * 2 - 1) * 0.3;
+      d[i] = prev * env * 0.55;
+    }
+    noiseBuffer = buf;
+    return buf;
+  }
+
+  var OPEN_MIDI = [40, 45, 50, 55, 59, 64];
+  var CHORD_FRETS = {
+    'Em': [0, 2, 2, 0, 0, 0], 'Am': [-1, 0, 2, 2, 1, 0], 'C': [-1, 3, 2, 0, 1, 0],
+    'G': [3, 2, 0, 0, 0, 3], 'D': [-1, -1, 0, 2, 3, 2], 'Dm': [-1, -1, 0, 2, 3, 1],
+    'A': [-1, 0, 2, 2, 2, 0], 'E': [0, 2, 2, 1, 0, 0], 'F': [1, 3, 3, 2, 1, 1],
+    'B7': [-1, 2, 1, 2, 0, 2], 'A7': [-1, 0, 2, 0, 2, 0], 'E7': [0, 2, 0, 1, 0, 0],
+    'Bm': [-1, 2, 4, 4, 3, 2], 'F#m': [2, 4, 4, 2, 2, 2], 'C#m': [-1, 4, 6, 6, 5, 4],
+    'Gm': [3, 5, 5, 3, 3, 3], 'Bb': [-1, 1, 3, 3, 3, 1], 'D#': [-1, 6, 8, 8, 8, 6],
+    'Cm': [-1, 3, 5, 5, 4, 3]
+  };
+
+  function strumPattern(text) {
+    var s = String(text || '');
+    var m = s.match(/[↓↑XХ](?:\s*[↓↑XХ])*/);
+    if (m) {
+      var p = m[0].replace(/\s+/g, '').replace(/Х/g, 'X').split('');
+      if (p.length) return p;
+    }
+    var low = s.toLowerCase();
+    if (low.indexOf('восемь ударов') !== -1) return '↓↓↓↓↓↓↓↓'.split('');
+    if (low.indexOf('восьмёрка') !== -1 || low.indexOf('восьмерка') !== -1) return '↓↑↓↑↓↑↓↑'.split('');
+    if (low.indexOf('шестёрка') !== -1 || low.indexOf('шестерка') !== -1) return '↓↓↑↑↓↑'.split('');
+    if (low.indexOf('три удара') !== -1) return '↓↓↓'.split('');
+    if (low.indexOf('четвёрка') !== -1 || low.indexOf('четверка') !== -1) return '↓↑↓↑'.split('');
+    return '↓↑↓↑'.split('');
+  }
+
+  function scheduleStrum(ac, dest, sources, time, frets, up) {
+    var order = up ? [5, 4, 3, 2, 1, 0] : [0, 1, 2, 3, 4, 5];
+    var gap = up ? 0.009 : 0.012;
+    var n = 0;
+    for (var i = 0; i < order.length; i++) {
+      var s = order[i];
+      if (up && s === 0) continue;
+      var f = frets[s];
+      if (f < 0) continue;
+      var src = ac.createBufferSource();
+      src.buffer = pluckBuffer(ac, OPEN_MIDI[s] + f);
+      src.connect(dest);
+      src.start(time + n * gap);
+      sources.push(src);
+      n++;
+    }
+  }
+
+  function scheduleMute(ac, dest, sources, time) {
+    var src = ac.createBufferSource();
+    src.buffer = getNoise(ac);
+    src.connect(dest);
+    src.start(time);
+    sources.push(src);
+  }
+
+  function updatePlayBtn() {
+    if (!modalPlay) return;
+    var on = !!(playState && modalPlay.dataset.song && playState.key === modalPlay.dataset.song);
+    modalPlay.textContent = on ? '■ Стоп' : '▶ Послушать аккорды';
+    modalPlay.classList.toggle('on', on);
+  }
+
+  function stopDemo() {
+    if (!playState) return;
+    var st = playState;
+    playState = null;
+    if (st.endTimer) clearTimeout(st.endTimer);
+    if (st.loopTimer) clearTimeout(st.loopTimer);
+    if (st.markTimer) clearInterval(st.markTimer);
+    highlightChord(0, -1);
+    st.sources.forEach(function (src) {
+      try { src.stop(); } catch (e) {}
+      try { src.disconnect(); } catch (e2) {}
+    });
+    (st.chain || []).forEach(function (n) { try { n.disconnect(); } catch (e3) {} });
+    try { st.master.disconnect(); } catch (e4) {}
+    updatePlayBtn();
+  }
+
+  function playSongDemo(key) {
+    stopDemo();
+    var data = SONG_DATA[key];
+    var row = rows[key];
+    if (!data || !row) return;
+    var ac = getAC();
+    if (!ac) return;
+    var pick = partSelect ? parseInt(partSelect.value, 10) || 0 : 0;
+    var parts = [];
+    data.parts.forEach(function (p, idx) {
+      if (!pick || pick === idx + 1) parts.push({ no: idx + 1, chords: p.chords });
+    });
+    var pattern = strumPattern(cellText(row, 4));
+    var step = 30 / bpm;
+    var master = ac.createGain();
+    master.gain.value = 0.42;
+    var chain = buildToneChain(ac, master, tone);
+    var st = {
+      key: key, sources: [], master: master, chain: chain, loop: !!(loopBox && loopBox.checked),
+      nextTime: ac.currentTime + 0.18, events: []
+    };
+    /* Подсвечивает аккорд, который звучит прямо сейчас. */
+    st.markChord = function () {
+      if (playState !== st) return;
+      var now = ac.currentTime;
+      for (var i = st.events.length - 1; i >= 0; i--) {
+        if (st.events[i].end < now - 1) st.events.splice(i, 1);
+      }
+      var cur = null;
+      for (var j = 0; j < st.events.length; j++) {
+        if (now >= st.events[j].start && now < st.events[j].end) { cur = st.events[j]; break; }
+      }
+      highlightChord(cur ? cur.part : 0, cur ? cur.chord : -1);
+    };
+    /* Планирует один круг выбранных частей начиная с момента from. Возвращает время конца. */
+    st.schedule = function (from) {
+      var t = from;
+      parts.forEach(function (part) {
+        part.chords.forEach(function (ch, ci) {
+          var frets = CHORD_FRETS[ch];
+          pattern.forEach(function (sym, i) {
+            var time = t + i * step;
+            if (frets) {
+              if (sym === 'X') scheduleMute(ac, master, st.sources, time);
+              else scheduleStrum(ac, master, st.sources, time, frets, sym === '↑');
+            }
+            if (sym !== 'X' && i % 2 === 0) st.sources.push(scheduleClick(ac, master, time, i === 0));
+          });
+          var chordEnd = t + pattern.length * step;
+          st.events.push({ part: part.no, chord: ci, start: t, end: chordEnd });
+          t = chordEnd;
+        });
+      });
+      return t;
+    };
+    playState = st;
+    updatePlayBtn();
+    var end = st.schedule(st.nextTime);
+    st.markTimer = setInterval(st.markChord, 60);
+    st.markChord();
+    if (st.loop) {
+      st.nextTime = end;
+      var lead = 0.4;
+      var queueNext = function () {
+        if (playState !== st) return;
+        var wait = Math.max(0, (st.nextTime - ac.currentTime - lead) * 1000);
+        st.loopTimer = setTimeout(function () {
+          if (playState !== st) return;
+          st.sources.length = 0;
+          st.nextTime = st.schedule(st.nextTime);
+          queueNext();
+        }, wait);
+      };
+      queueNext();
+    } else {
+      st.endTimer = setTimeout(function () {
+        if (playState === st) stopDemo();
+      }, Math.max(0, (end - ac.currentTime) * 1000 + 250));
+    }
+  }
+
+  if (partSelect) partSelect.addEventListener('change', function () {
+    updatePartHighlight();
+    highlightChord(0, -1);
+    if (playState && playState.key) playSongDemo(playState.key);
+  });
+  if (loopBox) loopBox.addEventListener('change', function () {
+    if (playState && playState.key) playSongDemo(playState.key);
+  });
+
+  var toneSelect = document.getElementById('songTone');
+  if (toneSelect) {
+    toneSelect.value = tone;
+    toneSelect.addEventListener('change', function () {
+      tone = this.value === 'electric' ? 'electric' : 'classical';
+      try { localStorage.setItem(TONE_KEY, tone); } catch (e5) {}
+      if (playState && playState.key) playSongDemo(playState.key);
+    });
+  }
+
+  var metroOn = false, metroBeat = 0, metroNext = 0, metroTimer = null;
+  var metroEls = {
+    toggle: document.getElementById('metroToggle'),
+    panel: document.getElementById('metroPanel'),
+    range: document.getElementById('metroRange'),
+    bpmOut: document.getElementById('metroBpm'),
+    minus: document.getElementById('metroMinus'),
+    plus: document.getElementById('metroPlus'),
+    beats: document.getElementById('metroBeats'),
+    accent: document.getElementById('metroAccent'),
+    start: document.getElementById('metroStart'),
+    dots: document.getElementById('metroDots')
+  };
+
+  function buildMetroDots() {
+    if (!metroEls.dots) return;
+    metroEls.dots.textContent = '';
+    for (var i = 0; i < beatsPerBar; i++) {
+      var d = document.createElement('span');
+      d.className = 'metro-dot' + (i === 0 ? ' accent' : '');
+      metroEls.dots.appendChild(d);
+    }
+  }
+
+  function setBpm(v) {
+    v = Math.max(40, Math.min(200, Math.round(v)));
+    bpm = v;
+    if (metroEls.range) metroEls.range.value = String(v);
+    if (metroEls.bpmOut) metroEls.bpmOut.textContent = String(v);
+  }
+
+  function metroHighlight(beat) {
+    if (!metroEls.dots) return;
+    Array.prototype.forEach.call(metroEls.dots.children, function (d, i) {
+      d.classList.toggle('on', i === beat);
+    });
+  }
+
+  function metroTick() {
+    var ac = AC;
+    if (!ac || !metroOn) return;
+    var horizon = ac.currentTime + 0.12;
+    while (metroNext < horizon) {
+      scheduleClick(ac, ac.destination, metroNext, accentFirst && metroBeat === 0);
+      (function (b, delay) {
+        setTimeout(function () { if (metroOn) metroHighlight(b); }, Math.max(0, delay * 1000));
+      })(metroBeat, metroNext - ac.currentTime);
+      metroNext += 60 / bpm;
+      metroBeat = (metroBeat + 1) % beatsPerBar;
+    }
+  }
+
+  function metroStart() {
+    var ac = getAC();
+    if (!ac) return;
+    metroOn = true;
+    metroBeat = 0;
+    metroNext = ac.currentTime + 0.12;
+    if (metroEls.start) {
+      metroEls.start.textContent = '■ Стоп';
+      metroEls.start.classList.add('on');
+    }
+    metroTick();
+    metroTimer = setInterval(metroTick, 25);
+  }
+
+  function metroStop() {
+    metroOn = false;
+    if (metroTimer) { clearInterval(metroTimer); metroTimer = null; }
+    if (metroEls.start) {
+      metroEls.start.textContent = '▶ Старт';
+      metroEls.start.classList.remove('on');
+    }
+    metroHighlight(-1);
+  }
+
+  if (metroEls.toggle && metroEls.panel) {
+    metroEls.toggle.addEventListener('click', function () {
+      var open = metroEls.panel.hidden;
+      metroEls.panel.hidden = !open;
+      metroEls.toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    if (metroEls.range) metroEls.range.addEventListener('input', function () { setBpm(+this.value); });
+    if (metroEls.minus) metroEls.minus.addEventListener('click', function () { setBpm(bpm - 5); });
+    if (metroEls.plus) metroEls.plus.addEventListener('click', function () { setBpm(bpm + 5); });
+    if (metroEls.beats) metroEls.beats.addEventListener('change', function () {
+      beatsPerBar = +this.value || 4;
+      if (metroOn) metroBeat = 0;
+      buildMetroDots();
+      metroHighlight(-1);
+    });
+    if (metroEls.accent) metroEls.accent.addEventListener('change', function () { accentFirst = this.checked; });
+    if (metroEls.start) metroEls.start.addEventListener('click', function () {
+      if (metroOn) metroStop(); else metroStart();
+    });
+    buildMetroDots();
+    setBpm(bpm);
+  }
+
+  buildAllList();
+  render();
+})();
+</script>
+</body>
+</html>
